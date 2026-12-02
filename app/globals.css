@@ -2192,3 +2192,200 @@ footer {
         height: 120px;
     }
 }
+
+/* ========================================================
+   Article Design Improvement (Global & Cluster Articles)
+   ======================================================== */
+
+/* A. パンくず・目次・本文リンク */
+.article-breadcrumb a {
+    color: #38bdf8;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.article-breadcrumb a:hover {
+    color: var(--brand-accent);
+}
+
+.article-toc-box {
+    background-color: #18181b;
+    border: 1px solid #3f3f46;
+    border-left: 4px solid var(--brand-accent);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin: 24px 0;
+}
+.article-toc-box a {
+    color: #38bdf8;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.article-toc-box a:hover {
+    color: var(--brand-accent);
+}
+
+/* 本文中の通常テキストリンク（ボタン系クラスを持たないもの） */
+.cluster-article-body a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]),
+.article-section a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]) {
+    color: #38bdf8;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font-weight: 600;
+}
+.cluster-article-body a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]):hover,
+.article-section a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]):hover {
+    color: var(--brand-accent);
+    text-decoration-thickness: 2px;
+}
+
+/* 外部リンクに ↗ アイコンを自動付与（ボタン以外） */
+.cluster-article-body a[target="_blank"]:not([class*="inline-flex"]):not([class*="btn-"])::after,
+.article-section a[target="_blank"]:not([class*="inline-flex"]):not([class*="btn-"])::after,
+#sec-sources a[target="_blank"]::after {
+    content: " ↗";
+    display: inline-block;
+    font-size: 0.85em;
+    margin-left: 2px;
+    text-decoration: none;
+}
+
+/* B. 本文内のテキストCTAリンクをボタン化 */
+.cluster-article-body a[rel*="sponsored"]:not([class*="inline-flex"]):not([class*="btn-"]) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: var(--brand-accent);
+    color: #09090b !important;
+    font-weight: 800;
+    text-decoration: none !important;
+    margin: 4px 2px;
+    transition: filter 0.2s ease;
+}
+.cluster-article-body a[rel*="sponsored"]:not([class*="inline-flex"]):not([class*="btn-"]):hover {
+    filter: brightness(1.1);
+}
+
+/* C. 見出しの階層化（H2 / H3 / H4） */
+.cluster-article-body h2,
+.article-section .section-headline {
+    background: linear-gradient(90deg, rgba(204, 255, 0, 0.14) 0%, rgba(24, 24, 27, 0.95) 100%);
+    border-left: 5px solid var(--brand-accent);
+    border-bottom: 1px solid #3f3f46;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 16px;
+    margin-top: 2.5rem;
+    margin-bottom: 1.25rem;
+    font-size: clamp(1.15rem, 3.2vw, 1.35rem);
+    font-weight: 900;
+    color: #ffffff;
+    line-height: 1.4;
+}
+.cluster-article-body > section:first-child h2,
+.article-section:first-child .section-headline {
+    margin-top: 0.5rem;
+}
+
+.cluster-article-body h3 {
+    border-left: 3px solid #38bdf8;
+    border-bottom: 1px solid #27272a;
+    padding: 4px 0 6px 12px;
+    margin-top: 1.8rem;
+    margin-bottom: 0.9rem;
+    font-size: 1.125rem !important;
+    font-weight: 800;
+    color: #f4f4f5;
+    line-height: 1.45;
+}
+
+.cluster-article-body h4 {
+    border-left: 2px solid #a1a1aa;
+    padding-left: 10px;
+    margin-top: 1.4rem;
+    margin-bottom: 0.6rem;
+    font-size: 1rem !important;
+    font-weight: 700;
+    color: #e4e4e7;
+}
+
+/* D. テーブル（全セル罫線・ヘッダー背景・ゼブラストライプ・上揃え・横スクロール） */
+.cluster-article-body .overflow-x-auto {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 1.25rem 0;
+    border-radius: 8px;
+    border: 1px solid #3f3f46;
+}
+.cluster-article-body table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse !important;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+.cluster-article-body table thead th {
+    background-color: #27272a;
+    color: #ffffff;
+    font-weight: 800;
+    text-align: center;
+    padding: 12px 12px;
+    border: 1px solid #3f3f46;
+    white-space: nowrap;
+}
+.cluster-article-body table tbody td {
+    padding: 10px 12px;
+    border: 1px solid #3f3f46;
+    vertical-align: top;
+    color: #e4e4e7;
+}
+.cluster-article-body table tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+.cluster-article-body table tbody tr:hover {
+    background-color: rgba(204, 255, 0, 0.05);
+}
+
+/* E. 本文・レイアウトの基本 */
+.cluster-article-body {
+    line-height: 1.85;
+}
+.cluster-article-body p {
+    margin-bottom: 1.15em;
+    line-height: 1.85;
+}
+
+/* F. FAQ */
+.faq-item {
+    background-color: #18181b;
+    border: 1px solid #3f3f46;
+    border-radius: 10px;
+    padding: 18px 20px;
+}
+.faq-q {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--brand-accent);
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed #3f3f46;
+    line-height: 1.45;
+}
+.faq-a {
+    font-size: 0.92rem;
+    color: #e4e4e7;
+    line-height: 1.8;
+}
+
+/* G. PR表記 */
+.pr-notice-box {
+    font-size: 12px;
+    color: #d4d4d8;
+    background-color: #18181b;
+    border: 1px solid #3f3f46;
+    border-left: 4px solid #a1a1aa;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    line-height: 1.65;
+}

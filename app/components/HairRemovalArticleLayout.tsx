@@ -114,18 +114,7 @@ export default function HairRemovalArticleLayout({ article }: Props) {
         </nav>
 
         {/* 冒頭PR表記 */}
-        <div
-          style={{
-            fontSize: "12px",
-            color: "#d4d4d8",
-            backgroundColor: "#18181b",
-            border: "1px solid #3f3f46",
-            borderRadius: "8px",
-            padding: "10px 14px",
-            marginBottom: "18px",
-            lineHeight: 1.6,
-          }}
-        >
+        <div className="pr-notice-box">
           【PR】本記事はプロモーションを含みます。記事内の製品仕様・対応部位・価格・料金データは、各メーカー公式サイト・取扱説明書・公式FAQおよび各医療機関・サロンの公式公開情報（2026-12-02確認）に基づき照合しています。
         </div>
 
@@ -143,7 +132,7 @@ export default function HairRemovalArticleLayout({ article }: Props) {
         {/* 目次ボックス */}
         <nav
           aria-label="記事の目次"
-          className="my-6 p-4 sm:p-5 rounded-xl bg-zinc-900/70 border border-zinc-800"
+          className="article-toc-box"
         >
           <div className="text-xs font-black text-[#ccff00] tracking-wider uppercase mb-2.5">
             CONTENTS｜本記事の目次
