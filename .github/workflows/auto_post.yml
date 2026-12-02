@@ -133,6 +133,7 @@ jobs:
           python scripts/auto_post.py
 
       - name: Post Article Summary & Promotion to Bluesky
+        if: false # Bluesky自動投稿を停止（mens側でいいね・フォローのみ稼働）
         env:
           BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE || 'tigyu-cosme.bsky.social' }}
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD || 'ebeq-ainb-o63m-tfwc' }}
