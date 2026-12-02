@@ -1,6 +1,11 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getPostBySlug, getAllPosts } from "@/data/posts";
+import {
+  HAIR_REMOVAL_CLUSTER_ARTICLES,
+  getHairRemovalArticleBySlug,
+} from "@/data/hairRemovalArticles";
+import HairRemovalArticleLayout from "@/app/components/HairRemovalArticleLayout";
 import ComparisonTable from "@/app/components/ComparisonTable";
 import StickyCtaBar from "@/app/components/StickyCtaBar";
 import type { Metadata } from "next";
@@ -11,14 +16,55 @@ interface PageProps {
 
 export async function generateStaticParams() {
   const posts = getAllPosts();
-  return posts.map((post) => ({
-    slug: post.slug,
-  }));
+  return [
+    ...posts.map((post) => ({
+      slug: post.slug,
+    })),
+    ...HAIR_REMOVAL_CLUSTER_ARTICLES.map((article) => ({
+      slug: article.slug,
+    })),
+  ];
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const decodedSlug = decodeURIComponent(slug);
+
+  const clusterArticle =
+    getHairRemovalArticleBySlug(decodedSlug) || getHairRemovalArticleBySlug(slug);
+  if (clusterArticle) {
+    const pageUrl = `https://tigyu-mens.vercel.app/posts/${clusterArticle.slug}`;
+    return {
+      title: clusterArticle.title,
+      description: clusterArticle.excerpt,
+      keywords: [
+        clusterArticle.category,
+        ...clusterArticle.tags.map((t) => t.replace("#", "")),
+        "家庭用脱毛器",
+        "メンズ脱毛",
+        "徹底比較",
+      ],
+      alternates: {
+        canonical: pageUrl,
+      },
+      ...(clusterArticle.hiddenFromFeed
+        ? { robots: { index: false, follow: true } }
+        : {}),
+      openGraph: {
+        title: clusterArticle.title,
+        description: clusterArticle.excerpt,
+        url: pageUrl,
+        type: "article",
+        publishedTime: clusterArticle.date,
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: clusterArticle.title,
+        description: clusterArticle.excerpt,
+      },
+    };
+  }
+
   const post = getPostBySlug(decodedSlug) || getPostBySlug(slug);
   if (!post) return {};
 
@@ -68,6 +114,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function PostPage({ params }: PageProps) {
   const { slug } = await params;
   const decodedSlug = decodeURIComponent(slug);
+
+  const clusterArticle =
+    getHairRemovalArticleBySlug(decodedSlug) || getHairRemovalArticleBySlug(slug);
+  if (clusterArticle) {
+    return <HairRemovalArticleLayout article={clusterArticle} />;
+  }
+
   const post = getPostBySlug(decodedSlug) || getPostBySlug(slug);
 
   if (!post) {
