@@ -7,7 +7,14 @@ with open('.env') as f:
     env = dict(line.strip().split('=', 1) for line in f if '=' in line and not line.strip().startswith('#'))
 
 key = env['GEMINI_API_KEY']
-models = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.5-flash']
+models = [
+    'gemini-4-hydrogen',
+    'gemini-4-neon',
+    'gemini-4-carbon',
+    'gemini-4-argon',
+    'gemini-3.8-flash',
+    'gemini-2.5-flash'
+]
 
 prompt = """
 あなたはZ世代・20代の垢抜けたい男子を熱血指導する「ゼロから始める垢抜けコスメ塾 塾長」です。

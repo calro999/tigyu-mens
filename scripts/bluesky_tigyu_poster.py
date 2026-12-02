@@ -37,20 +37,18 @@ BLUESKY_APP_PASSWORD = os.environ.get("BLUESKY_APP_PASSWORD", "ebeq-ainb-o63m-tf
 DEFAULT_BLOG_URL = os.environ.get("TIGYU_BLOG_URL", "https://tigyu-mens.vercel.app")
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY")
 
-# ユーザー規則に基づく最新Gemini対応モデル一覧（Gemini 1.5は完全廃止済みのため除外）
+# ユーザー規則・API確認に基づく最新Gemini対応モデル一覧（Gemini 4系中心＋安定モデル）
 GEMINI_MODELS = [
-    "gemini-3.5-flash-lite",
-    "gemini-3.1-flash-lite",
-    "gemini-2.5-flash",
-    "gemini-3.5-flash",
-    "gemini-3.6-flash",
+    "gemini-4-hydrogen",
+    "gemini-4-neon",
+    "gemini-4-carbon",
+    "gemini-4-argon",
+    "gemini-3.8-flash",
     "gemini-3.7-flash",
-    "gemini-2.0-flash",
-    "gemini-2.0-flash-lite",
-    "gemini-2.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-2.5-flash",
     "gemini-2.5-pro",
-    "gemini-3-flash",
-    "gemini-3.1-pro"
 ]
 
 def load_posted_history():
