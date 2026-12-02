@@ -2224,25 +2224,25 @@ footer {
     color: var(--brand-accent);
 }
 
-/* 本文中の通常テキストリンク（ボタン系クラスを持たないもの） */
-.cluster-article-body a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]),
-.article-section a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]),
+/* 本文中の通常テキストリンク（ボタン系・ブロックカード系を持たないもの） */
+.cluster-article-body a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block"]):not(:has(div, h3, h4, ul, p)),
+.article-section a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block"]):not(:has(div, h3, h4, ul, p)),
 #sec-sources a {
     color: #38bdf8 !important;
     text-decoration: underline !important;
     text-underline-offset: 3px;
     font-weight: 600;
 }
-.cluster-article-body a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]):hover,
-.article-section a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]):hover,
+.cluster-article-body a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block"]):not(:has(div, h3, h4, ul, p)):hover,
+.article-section a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block"]):not(:has(div, h3, h4, ul, p)):hover,
 #sec-sources a:hover {
     color: var(--brand-accent) !important;
     text-decoration-thickness: 2px;
 }
 
-/* 外部リンクに ↗ アイコンを自動付与（ボタン以外） */
-.cluster-article-body a[target="_blank"]:not([class*="inline-flex"]):not([class*="btn-"])::after,
-.article-section a[target="_blank"]:not([class*="inline-flex"]):not([class*="btn-"])::after,
+/* 外部リンクに ↗ アイコンを自動付与（ボタン・ブロックカード以外） */
+.cluster-article-body a[target="_blank"]:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block"]):not(:has(div, h3, h4, ul, p))::after,
+.article-section a[target="_blank"]:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block"]):not(:has(div, h3, h4, ul, p))::after,
 #sec-sources a[target="_blank"]::after {
     content: " ↗";
     display: inline-block;
@@ -2251,12 +2251,12 @@ footer {
     text-decoration: none;
 }
 
-/* B. 外部ショップへのCTAリンクを確実にボタン化（inline-flexの有無に関わらずライム背景＋黒文字） */
-.cluster-article-body a[rel*="sponsored"]:not([class*="block p-"]),
-.cluster-article-body a[href*="px.a8.net"]:not([class*="block p-"]),
-.cluster-article-body a[href*="amazon."]:not([class*="block p-"]),
-.cluster-article-body a[href*="rakuten.co.jp"]:not([class*="block p-"]),
-.cluster-article-body a[href*="af.moshimo.com"]:not([class*="block p-"]) {
+/* B. 外部ショップへの単独CTAリンクを確実にボタン化（ブロックカード型アンカーは除外） */
+.cluster-article-body a[rel*="sponsored"]:not([class*="block"]):not(:has(div, h3, h4, ul, p)),
+.cluster-article-body a[href*="px.a8.net"]:not([class*="block"]):not(:has(div, h3, h4, ul, p)),
+.cluster-article-body a[href*="amazon."]:not([class*="block"]):not(:has(div, h3, h4, ul, p)),
+.cluster-article-body a[href*="rakuten.co.jp"]:not([class*="block"]):not(:has(div, h3, h4, ul, p)),
+.cluster-article-body a[href*="af.moshimo.com"]:not([class*="block"]):not(:has(div, h3, h4, ul, p)) {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
@@ -2269,11 +2269,11 @@ footer {
     margin: 4px 2px;
     transition: filter 0.2s ease;
 }
-.cluster-article-body a[rel*="sponsored"]:not([class*="block p-"]):hover,
-.cluster-article-body a[href*="px.a8.net"]:not([class*="block p-"]):hover,
-.cluster-article-body a[href*="amazon."]:not([class*="block p-"]):hover,
-.cluster-article-body a[href*="rakuten.co.jp"]:not([class*="block p-"]):hover,
-.cluster-article-body a[href*="af.moshimo.com"]:not([class*="block p-"]):hover {
+.cluster-article-body a[rel*="sponsored"]:not([class*="block"]):not(:has(div, h3, h4, ul, p)):hover,
+.cluster-article-body a[href*="px.a8.net"]:not([class*="block"]):not(:has(div, h3, h4, ul, p)):hover,
+.cluster-article-body a[href*="amazon."]:not([class*="block"]):not(:has(div, h3, h4, ul, p)):hover,
+.cluster-article-body a[href*="rakuten.co.jp"]:not([class*="block"]):not(:has(div, h3, h4, ul, p)):hover,
+.cluster-article-body a[href*="af.moshimo.com"]:not([class*="block"]):not(:has(div, h3, h4, ul, p)):hover {
     filter: brightness(1.1);
 }
 .cluster-article-body a[rel*="sponsored"]::after,
