@@ -2226,15 +2226,17 @@ footer {
 
 /* 本文中の通常テキストリンク（ボタン系クラスを持たないもの） */
 .cluster-article-body a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]),
-.article-section a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]) {
-    color: #38bdf8;
-    text-decoration: underline;
+.article-section a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]),
+#sec-sources a {
+    color: #38bdf8 !important;
+    text-decoration: underline !important;
     text-underline-offset: 3px;
     font-weight: 600;
 }
 .cluster-article-body a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]):hover,
-.article-section a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]):hover {
-    color: var(--brand-accent);
+.article-section a:not([class*="inline-flex"]):not([class*="btn-"]):not([class*="block p-"]):hover,
+#sec-sources a:hover {
+    color: var(--brand-accent) !important;
     text-decoration-thickness: 2px;
 }
 
@@ -2249,22 +2251,37 @@ footer {
     text-decoration: none;
 }
 
-/* B. 本文内のテキストCTAリンクをボタン化 */
-.cluster-article-body a[rel*="sponsored"]:not([class*="inline-flex"]):not([class*="btn-"]) {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 8px 16px;
-    border-radius: 8px;
-    background-color: var(--brand-accent);
+/* B. 外部ショップへのCTAリンクを確実にボタン化（inline-flexの有無に関わらずライム背景＋黒文字） */
+.cluster-article-body a[rel*="sponsored"]:not([class*="block p-"]),
+.cluster-article-body a[href*="px.a8.net"]:not([class*="block p-"]),
+.cluster-article-body a[href*="amazon."]:not([class*="block p-"]),
+.cluster-article-body a[href*="rakuten.co.jp"]:not([class*="block p-"]),
+.cluster-article-body a[href*="af.moshimo.com"]:not([class*="block p-"]) {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 8px 16px !important;
+    border-radius: 8px !important;
+    background-color: #ccff00 !important;
     color: #09090b !important;
-    font-weight: 800;
+    font-weight: 800 !important;
     text-decoration: none !important;
     margin: 4px 2px;
     transition: filter 0.2s ease;
 }
-.cluster-article-body a[rel*="sponsored"]:not([class*="inline-flex"]):not([class*="btn-"]):hover {
+.cluster-article-body a[rel*="sponsored"]:not([class*="block p-"]):hover,
+.cluster-article-body a[href*="px.a8.net"]:not([class*="block p-"]):hover,
+.cluster-article-body a[href*="amazon."]:not([class*="block p-"]):hover,
+.cluster-article-body a[href*="rakuten.co.jp"]:not([class*="block p-"]):hover,
+.cluster-article-body a[href*="af.moshimo.com"]:not([class*="block p-"]):hover {
     filter: brightness(1.1);
+}
+.cluster-article-body a[rel*="sponsored"]::after,
+.cluster-article-body a[href*="px.a8.net"]::after,
+.cluster-article-body a[href*="amazon."]::after,
+.cluster-article-body a[href*="rakuten.co.jp"]::after,
+.cluster-article-body a[href*="af.moshimo.com"]::after {
+    content: none !important;
 }
 
 /* C. 見出しの階層化（H2 / H3 / H4） */
