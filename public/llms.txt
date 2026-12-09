@@ -1,0 +1,9 @@
+# tigyu-mens（メンズ美容・家庭用脱毛器）
+
+> 本気で変わりたい男性のためのメンズ美容メディア。家庭用脱毛器は公式仕様と取扱説明書を部位別に照合した比較、総コスト計算、口コミの集計分析で検証しています。スキンケアなど垢抜けのカリキュラムとレビューも掲載しています。
+
+## Main
+- [トップ](https://tigyu-mens.vercel.app/): メンズ美容の入口
+- [カリキュラム](https://tigyu-mens.vercel.app/curriculum): 垢抜けロードマップ
+- [レビュー](https://tigyu-mens.vercel.app/reviews): 商品レビュー一覧
+- [ランキング](https://tigyu-mens.vercel.app/ranking): 人気ランキング
