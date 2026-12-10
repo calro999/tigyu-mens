@@ -7,10 +7,10 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://tigyu-mens.vercel.app"),
   title: {
-    default: "もうチー牛とは呼ばせない！ ゼロから始める垢抜けコスメ塾",
+    default: "メンズコスメ初心者の垢抜けロードマップ｜ゼロから始める垢抜けコスメ塾（チー牛卒業）",
     template: "%s | もうチー牛とは呼ばせない！垢抜けコスメ塾",
   },
-  description: "【公式塾】本気で変わりたい男のための劇的垢抜けロードマップ。乾燥肌・脂性肌別の比較テーブル、青髭対策、眉毛・ヘアセットからニオイ対策まで楽天高画質レビューで徹底検証。",
+  description: "男の垢抜けに必要な順番（洗顔・保湿・毛穴ケア・青髭・眉毛・ニオイ対策）を、肌質別の比較と総コストで整理したメンズコスメメディア。クレンジングバームやビタミンC誘導体美容液、家庭用脱毛器の総コスト比較まで、初心者が迷わないロードマップを公開中。",
   keywords: [
     "メンズコスメ",
     "チー牛 垢抜け",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     telephone: false,
   },
   openGraph: {
-    title: "もうチー牛とは呼ばせない！ ゼロから始める垢抜けコスメ塾",
+    title: "メンズコスメ初心者の垢抜けロードマップ｜ゼロから始める垢抜けコスメ塾（チー牛卒業）",
     description: "男の劇的垢抜け検証メディア。チー牛脱却のための肌質別比較＆最短ロードマップ。",
     url: "https://tigyu-mens.vercel.app",
     siteName: "もうチー牛とは呼ばせない！ ゼロから始める垢抜けコスメ塾",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "もうチー牛とは呼ばせない！ ゼロから始める垢抜けコスメ塾",
+    title: "メンズコスメ初心者の垢抜けロードマップ｜ゼロから始める垢抜けコスメ塾（チー牛卒業）",
     description: "男の劇的垢抜け検証メディア。チー牛脱却のための肌質別比較＆最短ロードマップ。",
     creator: "@tigyu-cosme.bsky.social",
   },
