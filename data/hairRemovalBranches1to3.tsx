@@ -558,7 +558,7 @@ export const hairRemovalBranch3: HairRemovalClusterArticle = {
     },
     {
       q: "ケノンは本体79,800円以外にカートリッジの追加購入が必ず必要ですか？",
-      a: "いいえ。本体付属のスーパープレミアム2カートリッジだけでLv.10約50万発（全身ケア数人分）の寿命があるため、追加購入なしでも十分運用できます。必要に応じてストロングカートリッジ（10,900円・税込）等を買い足す形になります。",
+      a: "いいえ。本体付属のスーパープレミアム2カートリッジだけでLv.10約50万発（全身ケア数人分）の寿命があるため、追加購入なしでも十分運用できます。必要に応じてストロングカートリッジ（10,000円・税込）等を買い足す形になります。",
     },
     {
       q: "医療脱毛のコース契約後に追加費用（麻酔代・シェービング代など）はかかりますか？",
@@ -654,7 +654,7 @@ export const hairRemovalBranch3: HairRemovalClusterArticle = {
               </tr>
               <tr>
                 <td className="p-3 font-bold text-amber-400">ケノン（家庭用）</td>
-                <td className="p-3">79,800円（＋必要に応じストロング10,900円）</td>
+                <td className="p-3">79,800円（＋必要に応じストロング10,000円）</td>
                 <td className="p-3 font-bold text-emerald-400">79,800円〜90,700円</td>
                 <td className="p-3">標準付属SP2だけで全身約50万発（Lv.10時）</td>
               </tr>
@@ -697,7 +697,7 @@ export const hairRemovalBranch3: HairRemovalClusterArticle = {
             ・<strong>Ulike Air 10 Max</strong>：希望小売価格 69,800円（税込）／照射回数 最大約90万発 → <strong>1発あたり約0.078円</strong>。1年（12ヶ月）換算で月約5,817円、2年換算で月約2,908円。カートリッジ交換不要の本体一体型です。
           </p>
           <p>
-            ・<strong>ケノン（KE-NON）</strong>：本体価格 79,800円（税込）／標準付属スーパープレミアム2（Lv.10時50万発） → <strong>1発あたり約0.160円</strong>（Lv.1時300万発なら約0.027円）。追加でストロングカートリッジ（10,900円・税込／Lv.10時1万発）を足しても合計90,700円で、2年換算なら月約3,779円に収まります。
+            ・<strong>ケノン（KE-NON）</strong>：本体価格 79,800円（税込）／標準付属スーパープレミアム2（Lv.10時50万発） → <strong>1発あたり約0.160円</strong>（Lv.1時300万発なら約0.027円）。追加でストロングカートリッジ（10,000円・税込／Lv.10時1万発）を足しても合計90,700円で、2年換算なら月約3,779円に収まります。
           </p>
           <p>
             ・<strong>トリア 4X</strong>：公式価格 89,000円（税込）。充電式のコードレスレーザーで、カートリッジ交換は不要です。2年換算で月約3,708円となります。
@@ -726,7 +726,7 @@ export const hairRemovalBranch3: HairRemovalClusterArticle = {
               <tbody className="divide-y divide-zinc-800/80">
                 <tr>
                   <td className="p-2.5 font-bold text-white">追加オプション費用</td>
-                  <td className="p-2.5">基本0円（ケノンで別売カートリッジ購入時のみ10,900円）</td>
+                  <td className="p-2.5">基本0円（ケノンで別売ストロングカートリッジ購入時のみ10,000円）</td>
                   <td className="p-2.5">麻酔代・シェービング代等が別途かかる場合あり</td>
                   <td className="p-2.5">回数を重ねるごとに都度支払いが発生</td>
                 </tr>
@@ -810,7 +810,7 @@ export const hairRemovalBranch3: HairRemovalClusterArticle = {
                 <tr>
                   <td className="p-2.5 font-bold text-white">追加カートリッジ代</td>
                   <td className="p-2.5">0円（交換不要・最大約90万発）</td>
-                  <td className="p-2.5">基本0円（SP2で50万発／ストロング追加時10,900円）</td>
+                  <td className="p-2.5">基本0円（SP2で50万発／ストロング追加時10,000円）</td>
                   <td className="p-2.5">0円（充電式一体型）</td>
                 </tr>
                 <tr>

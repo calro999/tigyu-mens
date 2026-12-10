@@ -46,6 +46,9 @@ export const CLUSTER_SLUGS = {
   branch3: "home-hair-removal-vs-clinic-salon-total-cost",
   branch4: "kenon-beard-how-to-use-range-level-cooling",
   branch5: "kenon-used-secondhand-risk-warranty-cartridge",
+  branch6: "mens-vio-home-hair-removal-device-usable",
+  branch7: "beard-hair-removal-device-pain-cooling",
+  branch8: "home-hair-removal-shot-count-lifespan-cartridge",
 } as const;
 
 export const CLUSTER_TITLES: Record<keyof typeof CLUSTER_SLUGS, string> = {
@@ -55,4 +58,7 @@ export const CLUSTER_TITLES: Record<keyof typeof CLUSTER_SLUGS, string> = {
   branch3: "家庭用脱毛器と医療・サロン、結局どっちが安い？ヒゲ・全身・VIO別に総額で比較",
   branch4: "ケノンはヒゲにも使える？公式の範囲・レベル・冷やし方をそのまま解説",
   branch5: "ケノンの中古はやめた方がいい？保証なし・カートリッジが買えない失敗パターン",
+  branch6: "メンズVIOに家庭用脱毛器は使える？粘膜は不可、Vラインの可否を公式仕様と取説で部位別に照合",
+  branch7: "ヒゲ脱毛器は痛い？痛みの理由と冷却方式の違い、出力の上げ方、保冷剤の使い方を機種横断で整理",
+  branch8: "家庭用脱毛器の照射回数と寿命はどれくらい？部位別の考え方・カートリッジ型と一体型の総コスト・買い替えの目安",
 };

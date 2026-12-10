@@ -457,6 +457,50 @@ def verify_image_url(url):
     except Exception:
         return False
 
+def rank_by_relevance(raw_items, keyword):
+    """キーワード語との一致度(商品名重視)とレビュー品質で並べ替え、無関係な商品を除外する"""
+    tokens = [t.lower() for t in keyword.split() if len(t) >= 2]
+    ng_words = ["ケース", "カバー", "ホルダー", "スタンド", "交換", "替刃", "替え", "リフィルのみ", "ステッカー", "本体のみ"]
+    # メンズ美容・身だしなみと無関係な商品ジャンル（キーワード自体に含まれる場合のみ許可）
+    offtopic = [
+        "スマホケース", "iPhone", "アイフォン", "Galaxy", "スマホ", "手帳型", "強化ガラス", "フィルム",
+        "靴下", "ソックス", "スニーカー", "シューズ", "ブーツ", "サンダル", "スリッパ", "インソール",
+        "バッグ", "カバン", "鞄", "リュック", "トート", "ショルダー", "ポーチ", "ボストン",
+        "アニメ", "キャラ", "キャラクター", "グッズ", "コスプレ", "推し", "ぬいぐるみ", "フィギュア",
+        "抱き枕", "ポスター", "タペストリー", "アクスタ", "缶バッジ", "ステッカー", "ラバスト", "マウスパッド",
+        "Tシャツ", "パーカー", "トレーナー", "ジャージ", "ワンピース", "スカート", "レディース", "キッズ", "子供", "ベビー",
+        "ペット", "犬用", "猫用", "車用", "カー用品", "釣り", "工具", "DIY", "食品", "サプリ", "おもちゃ", "玩具",
+        "耳かき", "ミミカキ", "ASMR", "ゲーム", "カード", "文房具", "ノート", "壁紙", "カーテン",
+    ]
+    scored = []
+    for it in raw_items:
+        item = it.get("Item", it)
+        name = (item.get("itemName") or "").lower()
+        cap = (item.get("itemCaption") or "").lower()
+        name_hits = sum(1 for t in tokens if t in name)
+        cap_hits = sum(1 for t in tokens if t in cap)
+        # 商品名にキーワード語が最低2つ（語数が少なければ1つ）含まれないものは無関係とみなす
+        need = 2 if len(tokens) >= 3 else 1
+        if name_hits < need:
+            continue
+        if any(w in name for w in ng_words) and not any(w in keyword for w in ng_words):
+            continue
+        kw_l = keyword.lower()
+        if any(w.lower() in name and w.lower() not in kw_l for w in offtopic):
+            continue
+        rev_cnt = int(item.get("reviewCount", 0) or 0)
+        rev_ave = float(item.get("reviewAverage", 0.0) or 0.0)
+        if rev_cnt >= 5 and rev_ave and rev_ave < 3.8:
+            continue
+        score = name_hits * 10 + cap_hits * 2 + min(rev_cnt, 500) / 100 + rev_ave
+        scored.append((score, it))
+    scored.sort(key=lambda x: x[0], reverse=True)
+    ranked = [it for _, it in scored]
+    # 毎回同じ商品・同じ顔ぶれにならないよう、上位プール内で順序をランダム化
+    pool = ranked[:12]
+    random.shuffle(pool)
+    return pool + ranked[12:]
+
 def search_rakuten_items(keyword, hits=4):
     if not APP_ID or not ACCESS_KEY:
         raise RuntimeError("RAKUTEN_APP_ID または RAKUTEN_ACCESS_KEY が設定されていません。")
@@ -467,8 +511,11 @@ def search_rakuten_items(keyword, hits=4):
         "accessKey": ACCESS_KEY,
         "keyword": keyword,
         "format": "json",
-        "sort": "-reviewCount",
-        "hits": hits * 5
+        "sort": "standard",
+        "hits": 30,
+        "availability": 1,
+        "imageFlag": 1,
+        "NGKeyword": "中古 訳あり アウトレット 福袋 詰め替え用 交換用 ケースのみ 替えブレード 空容器 サンプル 試供品 まとめ買い"
     }
     if AFFILIATE_ID:
         params["affiliateId"] = AFFILIATE_ID
@@ -476,6 +523,7 @@ def search_rakuten_items(keyword, hits=4):
     selected = []
     seen_names = set()
     seen_imgs = set()
+    seen_brands = set()
 
     for attempt in range(3):
         try:
@@ -485,6 +533,7 @@ def search_rakuten_items(keyword, hits=4):
                 continue
             if r.status_code == 200:
                 raw_items = r.json().get("Items", [])
+                raw_items = rank_by_relevance(raw_items, keyword)
                 for it in raw_items:
                     item = it.get("Item", it)
                     raw_name = item.get("itemName", "")
@@ -494,6 +543,9 @@ def search_rakuten_items(keyword, hits=4):
 
                     name_key = re.sub(r'\s+', '', clean_name)[:10]
                     if name_key in seen_names:
+                        continue
+                    brand_key = brand.lower()
+                    if brand_key in seen_brands and len(selected) < hits - 1 and brand != "厳選ブランド":
                         continue
 
                     img = ""
@@ -529,6 +581,7 @@ def search_rakuten_items(keyword, hits=4):
 
                     seen_names.add(name_key)
                     seen_imgs.add(img)
+                    seen_brands.add(brand_key)
 
                     selected.append({
                         "name": clean_name,
@@ -739,7 +792,8 @@ def build_generation_prompt(topic_info, products_raw, target_directive=""):
 【絶対遵守ルール】
 1. AI臭い常套句（「いかがでしたでしょうか」「〜と言えるでしょう」「ぜひ参考にしてみてください」「ご紹介しました」等）は一切使用禁止。
 2. 読者が日常で直面しているリアルで生々しい場面（至近距離での会話、オフィスの蛍光灯、電車の窓に映る自分の姿など）を描写し、なぜ今すぐ対策すべきかを論理的かつ熱く語ること。
-3. 各商品のレビュー（itemDetails）は、それぞれの商品の価格・特徴・ターゲット区分に合わせて1点ずつ完全に異なる視点・語彙で具体的に執筆すること（同じ文言の使い回し厳禁）。
+3. 【正確性】商品名・商品説明抜粋に書かれていない成分・効果・数値・受賞歴・使用実績を捏造しないこと。断定できない点は「説明文では〜とされている」「〜を狙う人向け」と根拠のある範囲で表現し、医薬的な効能（治る・消える等）は断言しない。紹介商品が企画テーマと明らかに合わない場合も、商品の実際の用途の範囲で書くこと。
+3-2. 各商品のレビュー（itemDetails）は、それぞれの商品の価格・特徴・ターゲット区分に合わせて1点ずつ完全に異なる視点・語彙で具体的に執筆すること（同じ文言の使い回し厳禁）。
 4. 出力は必ず以下のキーを持つ有効なJSONオブジェクトのみとすること。
 
 {{

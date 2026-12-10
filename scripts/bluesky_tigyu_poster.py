@@ -362,9 +362,9 @@ def generate_tigyu_post_text(article, item):
 
     return text
 
-def build_bluesky_post_payload(post_text, site_article_url, affiliate_url, item_name):
+def build_bluesky_post_payload(post_text, site_article_url=None, affiliate_url=None, item_name=""):
     """
-    BlueskyのTextBuilderを用いて、リッチリンク・ハッシュタグを適切に配置した投稿データを作成
+    BlueskyのTextBuilderを用いて、リンクを完全に撤廃しプロフィール誘導＋ハッシュタグを配置した投稿データを作成
     上限300文字/バイト制限に余裕を持たせた設計。
     """
     tb = client_utils.TextBuilder()
@@ -372,33 +372,17 @@ def build_bluesky_post_payload(post_text, site_article_url, affiliate_url, item_
     # 1. 本文
     tb.text(post_text.strip() + "\n\n")
 
-    # 2. ブログ記事へのリンク（多彩な見出し＆ボタン）
-    link_intros = [
-        ("📖 徹底比較・詳細レビュー:\n", "👉 ブログで比較をチェック"),
-        ("🔍 アイテム選びの全貌はこちら:\n", "👉 ブログの検証結果を見る"),
-        ("📝 詳しい使い分け・リアル感想:\n", "👉 レビュー詳細を読む"),
-        ("💡 失敗しない選び方・比較まとめ:\n", "👉 詳しい記事はこちら"),
-        ("⚡️ 詳しい使用感と他社比較:\n", "👉 ブログで全比較を見る"),
+    # 2. プロフィールリンクへの誘導（リンクは一切貼らず、テキストのみで自然に誘導）
+    profile_guides = [
+        "👇 詳しい比較レビューやアイテム詳細はプロフのリンクからチェックしてみて！",
+        "🔍 他のアイテムとの徹底比較や詳細はプロフィールのリンクにまとめてます👇",
+        "📖 失敗しない選び方・リアルな検証結果はプロフのリンクから読めます！",
+        "💡 今回紹介したアイテムの詳細・最安チェックはプロフのリンクからどうぞ👇",
+        "⚡️ 劇的垢抜けアイテムの比較まとめはプロフィールのリンクに置いてます！",
     ]
-    l_intro, l_btn = random.choice(link_intros)
-    tb.text(l_intro)
-    tb.link(l_btn, site_article_url)
-    tb.text("\n\n")
+    tb.text(random.choice(profile_guides) + "\n\n")
 
-    # 3. 厳選アイテムの楽天アフィリンク（多彩な見出し＆ボタン）
-    if affiliate_url:
-        aff_intros = [
-            ("🛒 今回の劇的垢抜けアイテム:\n", "👉 楽天で詳細をチェック"),
-            ("🔥 ガチ推しの垢抜けギア:\n", "👉 楽天市場で見る"),
-            ("✨ 一発で清潔感カンストする名品:\n", "👉 楽天の最安・在庫を見る"),
-            ("🛍️ 清潔感爆上げの神アイテム:\n", "👉 楽天で今すぐチェック"),
-        ]
-        a_intro, a_btn = random.choice(aff_intros)
-        tb.text(a_intro)
-        tb.link(a_btn, affiliate_url)
-        tb.text("\n\n")
-
-    # 4. 厳選ハッシュタグ（ローテーション）
+    # 3. 厳選ハッシュタグ（ローテーション）
     tag_pool = ["垢抜け", "メンズコスメ", "清潔感", "メンズスキンケア", "メンズ美容", "身だしなみ", "男磨き"]
     random.shuffle(tag_pool)
     tags = tag_pool[:4]

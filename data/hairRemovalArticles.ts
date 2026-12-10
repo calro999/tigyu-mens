@@ -10,6 +10,12 @@ import {
   hairRemovalBranch5,
 } from "@/data/hairRemovalBranches4to5";
 
+import {
+  hairRemovalBranch6,
+  hairRemovalBranch7,
+  hairRemovalBranch8,
+} from "@/data/hairRemovalBranches6to8";
+
 export const HAIR_REMOVAL_CLUSTER_ARTICLES: HairRemovalClusterArticle[] = [
   hairRemovalHubArticle,
   hairRemovalBranch1,
@@ -17,6 +23,9 @@ export const HAIR_REMOVAL_CLUSTER_ARTICLES: HairRemovalClusterArticle[] = [
   hairRemovalBranch3,
   hairRemovalBranch4,
   hairRemovalBranch5,
+  hairRemovalBranch6,
+  hairRemovalBranch7,
+  hairRemovalBranch8,
 ];
 
 export function getHairRemovalArticleBySlug(

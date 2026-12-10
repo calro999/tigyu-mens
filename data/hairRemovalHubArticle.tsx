@@ -28,6 +28,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
     { id: "sec-4axes", label: "失敗しないメンズ家庭用脱毛器の選び方4軸" },
     { id: "sec-models", label: "主要6機種の公式仕様・取説照合＆徹底解説" },
     { id: "sec-cost-summary", label: "家庭用 vs 医療脱毛 vs サロン｜総額コスト比較の要約" },
+    { id: "sec-deep-dive", label: "悩み別にさらに詳しく読む（VIO・痛み・寿命）" },
     { id: "sec-used-warning", label: "【注意】ケノンなど家庭用脱毛器の中古購入が危険な理由" },
   ],
   faqs: [
@@ -41,7 +42,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
     },
     {
       q: "ケノンは本体付属のスーパープレミアム2だけでヒゲのムダ毛ケアができますか？",
-      a: "はい、ケノン公式FAQにて標準付属のスーパープレミアム2カートリッジでもヒゲ・VIOを含む全身のムダ毛ケアに対応していることが案内されています（2026-12-02確認）。スーパープレミアム2はLv.10でも約50万発照射できるため、まずは付属カートリッジで開始し、より高出力でピンポイントに当てたい残毛に対して別売りのストロングカートリッジ（10,900円・税込）を検討する流れが一般的です。",
+      a: "はい、ケノン公式FAQにて標準付属のスーパープレミアム2カートリッジでもヒゲ・VIOを含む全身のムダ毛ケアに対応していることが案内されています（2026-12-02確認）。スーパープレミアム2はLv.10でも約50万発照射できるため、まずは付属カートリッジで開始し、より高出力でピンポイントに当てたい残毛に対して別売りのストロングカートリッジ（10,000円・税込）を検討する流れが一般的です。",
     },
     {
       q: "保冷剤で冷やすのが面倒な場合、どの機種を選べばいいですか？",
@@ -139,6 +140,24 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
       badge: "枝記事5｜中古リスク",
       title: CLUSTER_TITLES.branch5,
       summary: "ケノンの中古・譲渡品がメーカー保証も有償修理も対象外になる規約上のリスクを解説。",
+    },
+    {
+      slug: CLUSTER_SLUGS.branch6,
+      badge: "枝記事6｜VIOの可否",
+      title: CLUSTER_TITLES.branch6,
+      summary: "Vラインまで使える機種と、粘膜は不可という公式の線引きを部位別に照合。",
+    },
+    {
+      slug: CLUSTER_SLUGS.branch7,
+      badge: "枝記事7｜痛み・冷却",
+      title: CLUSTER_TITLES.branch7,
+      summary: "保冷剤・サファイア冷感・ジェルの違いと、出力を上げる順番を機種横断で整理。",
+    },
+    {
+      slug: CLUSTER_SLUGS.branch8,
+      badge: "枝記事8｜照射回数と寿命",
+      title: CLUSTER_TITLES.branch8,
+      summary: "公式の照射回数から1発あたりの単価と年数別の消費を試算し、交換型と一体型を比較。",
     },
   ],
   renderBody: () => (
@@ -411,7 +430,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
               軸4：照射寿命と総コスト（カートリッジ交換 vs 本体使い切り）
             </h3>
             <p className="text-sm text-zinc-300 leading-relaxed">
-              1台あたりの照射回数は、Ulike Air 10 Maxが最大約90万発、JOVS Dora Scrollが約50万発、ケノンのスーパープレミアム2がLv.10で約50万発（Lv.1で300万発）と、いずれも1人〜家族での長期ケアに十分な寿命を備えています。ケノンはカートリッジ交換式のため、将来的にカートリッジを買い足したり（例：ストロング10,900円・税込）、家族で衛生的にヘッドを分けたりできる点が特徴です。
+              1台あたりの照射回数は、Ulike Air 10 Maxが最大約90万発、JOVS Dora Scrollが約50万発、ケノンのスーパープレミアム2がLv.10で約50万発（Lv.1で300万発）と、いずれも1人〜家族での長期ケアに十分な寿命を備えています。ケノンはカートリッジ交換式のため、将来的にカートリッジを買い足したり（例：ストロング10,000円・税込）、家族で衛生的にヘッドを分けたりできる点が特徴です。
             </p>
           </div>
         </div>
@@ -466,7 +485,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
             株式会社エムテックが日本国内工場で製造するロングセラー機です。独自のUSPL（Ultra Short Pulse Light）発光技術と10段階の出力調整を搭載し、本体には「スーパープレミアム2カートリッジ」（Lv.1で300万発、Lv.10で50万発）が標準付属します。公式FAQにて、付属のスーパープレミアム2だけで鼻から下のヒゲやVIOを含む全身のムダ毛ケアに対応していることが明記されています。
           </p>
           <p className="text-sm text-zinc-300 leading-relaxed">
-            なお、冷却機能は本体に内蔵されていないため、公式マニュアル通りに「照射前後に保冷剤で10秒程度冷やす」手順が必須です。また、より高出力な「ストロングカートリッジ」（10,900円・税込／Lv.10寿命1万発）も別売りで用意されていますが、最初から必須というわけではなく、付属のスーパープレミアム2で進めた上で残った毛にピンポイントで使う選択肢と位置づけられています。
+            なお、冷却機能は本体に内蔵されていないため、公式マニュアル通りに「照射前後に保冷剤で10秒程度冷やす」手順が必須です。また、より高出力な「ストロングカートリッジ」（10,000円・税込／Lv.10寿命1万発）も別売りで用意されていますが、最初から必須というわけではなく、付属のスーパープレミアム2で進めた上で残った毛にピンポイントで使う選択肢と位置づけられています。
           </p>
           <KenonCentralCta
             heading="ケノン（KE-NON）新品本体セットの最新価格を確認する"
@@ -620,6 +639,36 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
       </section>
 
       {/* 6. 中古リスクの警告（必須一節） */}
+      <section id="sec-deep-dive" className="space-y-3">
+        <h2 className="section-headline">
+          <span>📚</span>
+          悩み別にさらに詳しく読む（VIO・痛み・寿命）
+        </h2>
+        <p>
+          機種を絞る段階で多い疑問は、次の3つに分かれます。それぞれ公式仕様と取扱説明書を照合した別記事にまとめています。
+        </p>
+        <ul className="list-disc list-inside space-y-2 text-sm text-zinc-300">
+          <li>
+            VIOに使えるのか、粘膜はどう扱われるのか：
+            <Link href={`/posts/${CLUSTER_SLUGS.branch6}`} className="text-[#ccff00] font-bold hover:underline">
+              メンズVIOに家庭用脱毛器は使える？部位別の公式照合
+            </Link>
+          </li>
+          <li>
+            ヒゲの痛みを冷却と出力でどう抑えるか：
+            <Link href={`/posts/${CLUSTER_SLUGS.branch7}`} className="text-[#ccff00] font-bold hover:underline">
+              ヒゲ脱毛器の痛みと冷却方式の違い
+            </Link>
+          </li>
+          <li>
+            「90万発」「50万発」は何年使えるのか：
+            <Link href={`/posts/${CLUSTER_SLUGS.branch8}`} className="text-[#ccff00] font-bold hover:underline">
+              照射回数・寿命とカートリッジ型・一体型の総コスト
+            </Link>
+          </li>
+        </ul>
+      </section>
+
       <section id="sec-used-warning" className="p-5 rounded-xl bg-rose-950/25 border border-rose-500/40 space-y-3">
         <h2 className="text-base sm:text-lg font-extrabold text-rose-300 flex items-center gap-2">
           <span>⚠️</span>
