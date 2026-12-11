@@ -3,8 +3,9 @@ import { getAllPosts } from "@/data/posts";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "検証・レビュー一覧 | もうチー牛とは呼ばせない！垢抜けコスメ塾",
-  description: "メンズコスメ・身だしなみギアの最新検証記事一覧。肌質別の比較テーブルとリアルなレビューを掲載中。",
+  title: "メンズコスメ レビュー一覧｜肌質別の検証・比較記事まとめ | 垢抜けコスメ塾",
+  description:
+    "メンズコスメ・スキンケア・身だしなみギアの検証レビュー一覧。乾燥肌・脂性肌など肌質別の比較表や選び方、成分・価格のチェックポイントをカテゴリ別に掲載しています。",
 };
 
 interface Props {

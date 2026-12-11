@@ -4,7 +4,8 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "殿堂入りランキング | もうチー牛とは呼ばせない！垢抜けコスメ塾",
-  description: "当塾で読者から最もアクセス・高評価を集めた神コスメ＆垢抜けギアの殿堂入りランキング。",
+  description:
+    "当塾で読者から最もアクセスと支持を集めたメンズコスメ・スキンケア・清潔感ギアの殿堂入りランキング。カテゴリ別の人気アイテムを比較表でチェックできます。",
 };
 
 export default function RankingPage() {

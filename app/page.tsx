@@ -307,6 +307,58 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* 注目テーマ別ガイド（内部リンク導線） */}
+      <section className="container" style={{ marginTop: "32px", marginBottom: "40px" }}>
+        <div className="section-header">
+          <div className="sec-title-wrap">
+            <span className="sec-en">Featured Guides</span>
+            <h2 className="sec-ja">悩み別・注目検証ガイド</h2>
+          </div>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {[
+            {
+              href: "/posts/mens-cleansing-balm-blackhead",
+              label: "毛穴・黒ずみ",
+              title: "メンズ クレンジングバーム 毛穴比較・選び方",
+            },
+            {
+              href: "/posts/mens-vitamin-c-serum-pores",
+              label: "美容液・毛穴",
+              title: "ビタミンC誘導体 美容液 メンズおすすめ比較",
+            },
+            {
+              href: "/posts/mens-home-hair-removal-device-comparison",
+              label: "ムダ毛・ヒゲ/VIO",
+              title: "メンズ家庭用脱毛器6機種 公式仕様・部位別比較",
+            },
+            {
+              href: "/posts/mens-bedhead-water-spray",
+              label: "朝のヘアセット",
+              title: "寝癖直し メンズおすすめミスト比較",
+            },
+            {
+              href: "/posts/mens-ankle-weight-walking-core",
+              label: "姿勢・トレーニング",
+              title: "アンクルウェイト デメリットと選び方ガイド",
+            },
+          ].map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="p-4 rounded-lg border border-zinc-800 bg-zinc-900/50 hover:border-[#ccff00]/60 transition-colors block"
+            >
+              <span className="text-[11px] font-bold text-[#ccff00] block mb-1">
+                {item.label}
+              </span>
+              <span className="text-sm font-bold text-white leading-snug block">
+                {item.title} →
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
     </main>
   );
 }
