@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:jsx": "python3 scripts/check-jsx.py"
   },
   "dependencies": {
     "next": "^16.4.6",
