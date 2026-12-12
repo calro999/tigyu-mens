@@ -7,3 +7,6 @@
 - [カリキュラム](https://tigyu-mens.vercel.app/curriculum): 垢抜けロードマップ
 - [レビュー](https://tigyu-mens.vercel.app/reviews): 商品レビュー一覧
 - [ランキング](https://tigyu-mens.vercel.app/ranking): 人気ランキング
+- [寝ても疲れが取れない男へ｜アイマスク・耳栓・ネックピローの選び方](https://tigyu-mens.vercel.app/posts/mens-sleep-goods-eye-mask-earplugs): 睡眠・集中グッズの選び方
+- [服がすぐ型崩れする原因はクローゼット｜ハンガーと収納の見直し方](https://tigyu-mens.vercel.app/posts/mens-closet-hanger-storage-guide): クローゼット収納・ハンガーの選び方
+- [デスクが散らかる男は垢抜けない｜ケーブル収納と集中グッズの選び方](https://tigyu-mens.vercel.app/posts/mens-desk-cable-storage-focus-goods): デスク収納・集中グッズの選び方

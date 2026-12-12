@@ -568,6 +568,9 @@ export default async function PostPage({ params }: PageProps) {
                       <div className="deep-dive-Action">
                         <div>
                           <span className="deep-dive-price">参考価格：{item.price}</span>
+                          {item.affiliateUrl.includes("base.shop") && (
+                            <span className="deep-dive-daily">📦 送料無料・ご注文後3〜7日で発送</span>
+                          )}
                           {item.dailyCost && (
                             <span className="deep-dive-daily">💡 {item.dailyCost}</span>
                           )}
@@ -578,7 +581,11 @@ export default async function PostPage({ params }: PageProps) {
                           rel="sponsored noopener noreferrer"
                           className="btn-rakuten"
                         >
-                          {item.affiliateUrl.includes("yahoo") ? "Yahoo!公式ストアで詳細＆最安値をチェック →" : "楽天市場で詳細＆口コミを見る →"}
+                          {item.affiliateUrl.includes("yahoo")
+                            ? "Yahoo!公式ストアで詳細＆最安値をチェック →"
+                            : item.affiliateUrl.includes("base.shop")
+                            ? "商品ページで詳細を見る →"
+                            : "楽天市場で詳細＆口コミを見る →"}
                         </a>
                       </div>
                     </div>
