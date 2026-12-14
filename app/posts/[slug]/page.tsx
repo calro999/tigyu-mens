@@ -69,7 +69,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!post) return {};
 
   const pageUrl = `https://tigyu-mens.vercel.app/posts/${post.slug}`;
-  const seoTitle = post.title.includes("2026") ? post.title : `【2026最新】${post.title}`;
+  const seoTitle = post.title;
 
   return {
     title: seoTitle,
@@ -92,7 +92,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url: pageUrl,
       type: "article",
       publishedTime: post.date.replace(/\./g, "-"),
-      modifiedTime: new Date().toISOString(),
+      modifiedTime: post.date.replace(/\./g, "-"),
       images: [
         {
           url: post.heroImage,

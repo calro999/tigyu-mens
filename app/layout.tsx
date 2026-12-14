@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://tigyu-mens.vercel.app"),
   title: {
     default: "メンズコスメ初心者の垢抜けロードマップ｜ゼロから始める垢抜けコスメ塾（チー牛卒業）",
-    template: "%s | もうチー牛とは呼ばせない！垢抜けコスメ塾",
+    template: "%s | 垢抜けコスメ塾",
   },
   description: "男の垢抜けに必要な順番（洗顔・保湿・毛穴ケア・青髭・眉毛・ニオイ対策）を、肌質別の比較と総コストで整理したメンズコスメメディア。クレンジングバームやビタミンC誘導体美容液、家庭用脱毛器の総コスト比較まで、初心者が迷わないロードマップを公開中。",
   keywords: [

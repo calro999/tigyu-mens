@@ -4,7 +4,7 @@ import { HAIR_REMOVAL_CLUSTER_ARTICLES } from "@/data/hairRemovalArticles";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://tigyu-mens.vercel.app";
-  const now = new Date();
+  const now = new Date(Math.max(...getAllPosts().map((p) => new Date(p.date.replace(/\./g, "-")).getTime())));
   const posts = getAllPosts();
 
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -54,7 +54,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const postRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
     url: `${baseUrl}/posts/${post.slug}`,
-    lastModified: now,
+    lastModified: new Date(post.date.replace(/\./g, "-")),
     changeFrequency: "weekly",
     priority: 0.85,
   }));
