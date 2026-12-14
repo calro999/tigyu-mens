@@ -62,9 +62,11 @@ export default function StickyCtaBar({ product }: Props) {
               <span className="text-xs font-black text-[#fbbf24]">
                 {product.price}
               </span>
-              <span className="text-[10px] text-zinc-400 hidden sm:inline">
-                ★{product.rating || 4.5} （送料無料・在庫確認）
-              </span>
+              {product.reviewCount > 0 && (
+                <span className="text-[10px] text-zinc-400 hidden sm:inline">
+                  ★{product.rating} （送料無料・在庫確認）
+                </span>
+              )}
             </div>
           </div>
         </div>
@@ -78,7 +80,7 @@ export default function StickyCtaBar({ product }: Props) {
             className="group relative inline-flex items-center justify-center px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-lg text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-[#ea580c] via-[#f97316] to-[#fb923c] shadow-lg shadow-orange-950/50 hover:brightness-110 active:scale-95 transition-all overflow-hidden"
           >
             <span className="relative z-10 flex items-center gap-1">
-              <span>{product.affiliateUrl.includes("yahoo") ? "公式で見る" : "楽天で詳細を見る"}</span>
+              <span>{product.affiliateUrl.includes("moshimo") || product.affiliateUrl.includes("yahoo") ? "公式で見る" : "楽天で詳細を見る"}</span>
               <span className="transition-transform group-hover:translate-x-0.5">→</span>
             </span>
             <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-700 ease-in-out" />

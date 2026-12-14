@@ -12,12 +12,12 @@ export default function ComparisonTable({ products }: Props) {
       <div className="comparison-header">
         <span className="comparison-bar"></span>
         <h3 className="comparison-heading">
-          【肌質・タイプ別】徹底比較テーブル＆おすすめアイテム
+          【タイプ別】徹底比較テーブル＆おすすめアイテム
         </h3>
       </div>
 
       <p className="comparison-desc">
-        「どれを買えばいいか分からない」を解消！自分の肌質・目的タイプ（乾燥・オイリー・混合肌・高機能）に合わせて選べば失敗しません。楽天公式の高画質レビューリンク付きです。
+        「どれを選べばいいか分からない」を解消するために、タイプと料金で並べました。金額は各公式・販売ページの表示をもとにしています。
       </p>
 
       {/* スマホ・タブレット向け高CVカードビュー */}
@@ -36,9 +36,11 @@ export default function ComparisonTable({ products }: Props) {
             )}
             <div className="comp-card-top">
               <span className="badge-skin">{p.targetSkin}</span>
-              <span className="comp-card-rating">
-                ★ {p.rating || 4.5} ({p.reviewCount || 120}件)
-              </span>
+              {p.reviewCount > 0 && (
+                <span className="comp-card-rating">
+                  ★ {p.rating} ({p.reviewCount}件)
+                </span>
+              )}
             </div>
             <div className="comp-card-body">
               <div className="comp-card-img">
@@ -79,9 +81,7 @@ export default function ComparisonTable({ products }: Props) {
               rel="sponsored noopener noreferrer"
               className="btn-rakuten comp-card-btn"
             >
-              {p.affiliateUrl.includes("yahoo")
-                ? "Yahoo!公式で最安値・在庫を見る →"
-                : "楽天市場で公式最安値・口コミを見る →"}
+              {p.affiliateUrl.includes("moshimo") ? "公式サイトで料金プランを見る →" : p.affiliateUrl.includes("yahoo") ? "Yahoo!公式で最安値・在庫を見る →" : "楽天市場で公式最安値・口コミを見る →"}
             </a>
           </div>
         ))}
@@ -125,9 +125,11 @@ export default function ComparisonTable({ products }: Props) {
                       <span className="item-name">{p.name}</span>
                       <span className="item-price">
                         {p.price}{" "}
-                        <span style={{ fontSize: "0.72rem", color: "#facc15", marginLeft: "6px" }}>
-                          ★{p.rating || 4.5} ({p.reviewCount || 120}件)
-                        </span>
+                        {p.reviewCount > 0 && (
+                          <span style={{ fontSize: "0.72rem", color: "#facc15", marginLeft: "6px" }}>
+                            ★{p.rating} ({p.reviewCount}件)
+                          </span>
+                        )}
                       </span>
                     </div>
                   </div>

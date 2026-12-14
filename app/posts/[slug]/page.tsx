@@ -111,6 +111,27 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
+
+function renderLinkedText(text?: string) {
+  if (!text) return null;
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return parts.map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (!m) return part;
+    const external = m[2].startsWith("http");
+    return (
+      <a
+        key={i}
+        href={m[2]}
+        {...(external ? { target: "_blank", rel: "sponsored noopener noreferrer" } : {})}
+        style={{ color: "#f97316", fontWeight: 700, textDecoration: "underline" }}
+      >
+        {m[1]}
+      </a>
+    );
+  });
+}
+
 export default async function PostPage({ params }: PageProps) {
   const { slug } = await params;
   const decodedSlug = decodeURIComponent(slug);
@@ -300,7 +321,7 @@ export default async function PostPage({ params }: PageProps) {
               marginTop: "12px",
             }}
           >
-            【PR】本記事は広告（楽天アフィリエイト等）を含みます。リンク経由で商品が購入されると、当サイトに報酬が支払われることがあります。
+            【PR】本記事は広告（アフィリエイト）を含みます。リンク経由で購入・申込みがあると、当サイトに報酬が支払われることがあります。
           </p>
         </div>
 
@@ -411,7 +432,7 @@ export default async function PostPage({ params }: PageProps) {
               <span>🔥</span>
               なぜ放置すると「足切り」されるのか？
             </h2>
-            <p className="section-body">{post.intro}</p>
+            <p className="section-body">{renderLinkedText(post.intro)}</p>
             <div className="advice-box">
               <span className="advice-title">【塾長からの警告とアドバイス】</span>
               <p className="advice-text">{post.problemStatement}</p>
@@ -733,7 +754,7 @@ export default async function PostPage({ params }: PageProps) {
               <span>🎯</span>
               まとめ：今日から始めるアクションプラン
             </h2>
-            <p className="section-body">{post.conclusion}</p>
+            <p className="section-body">{renderLinkedText(post.conclusion)}</p>
 
             {post.synergyTip && (
               <div className="synergy-box">
