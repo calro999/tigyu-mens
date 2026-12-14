@@ -341,16 +341,16 @@ export default async function PostPage({ params }: PageProps) {
 
         {/* 記事メインコンテンツ */}
         <div>
-          {/* E-E-A-T検証エビデンス＆監修バッジ（Google検索1位・信頼性シグナル） */}
+          {/* 編集方針バッジ */}
           <div className="flex flex-wrap items-center justify-between gap-2 p-3 my-4 rounded-lg bg-zinc-900/60 border border-zinc-800 text-xs text-zinc-400">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              <strong className="text-zinc-200">検証・監修：垢抜けコスメ塾 編集部</strong>
+              <strong className="text-zinc-200">編集：垢抜けコスメ塾 編集部</strong>
               <span className="hidden sm:inline text-zinc-500">|</span>
-              <span className="hidden sm:inline">楽天公式APIリアルタイム価格同期済</span>
+              <span className="hidden sm:inline">価格・口コミは掲載時点の情報</span>
             </div>
             <div className="flex items-center gap-2 text-[11px] text-zinc-400">
-              <span>✔ 2週間実機テスト済</span>
+              <span>✔ 公式仕様・口コミ集計に基づく比較</span>
               <span>✔ 忖度なしデメリット開示</span>
             </div>
           </div>
@@ -367,7 +367,7 @@ export default async function PostPage({ params }: PageProps) {
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed mb-3">
-                本検証で最も推奨するのは<strong>【{post.comparisonTable[0].brand}｜{post.comparisonTable[0].name}】</strong>（{post.comparisonTable[0].price}）。
+                本比較でまず候補になるのは<strong>【{post.comparisonTable[0].brand}｜{post.comparisonTable[0].name}】</strong>（{post.comparisonTable[0].price}）。
                 {post.comparisonTable[0].targetSkin}に最適化され、{post.comparisonTable[0].feature}。迷ったらまずこれを選べば失敗しません。
               </p>
               <div className="flex items-center justify-between gap-2 pt-2 border-t border-zinc-800/80">
@@ -544,7 +544,7 @@ export default async function PostPage({ params }: PageProps) {
               <span>🔍</span>
               {post.comparisonTable.length > 1
                 ? "【タイプ別】厳選アイテムの徹底解剖＆選ぶべき理由"
-                : "本命アイテムの徹底解剖＆ガチ検証レビュー"}
+                : "本命アイテムの比較・選び方ガイド"}
             </h2>
             <div className="deep-dive-list">
               {post.comparisonTable.map((item, idx) => (
@@ -795,7 +795,7 @@ export default async function PostPage({ params }: PageProps) {
           <section className="related-section">
             <h3 className="section-headline">
               <span style={{ width: "4px", height: "16px", background: "var(--brand-accent)", display: "inline-block" }}></span>
-              あわせて読みたい検証記事
+              あわせて読みたい比較記事
             </h3>
             <div className="related-grid">
               {relatedPosts.map((rel) => (
