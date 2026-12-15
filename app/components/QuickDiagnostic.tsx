@@ -198,7 +198,7 @@ export default function QuickDiagnostic() {
                   href={`/posts/${current.bestItem.articleSlug}`}
                   className="inline-flex items-center justify-center py-2.5 px-4 text-xs font-bold text-zinc-300 bg-zinc-800/80 hover:bg-zinc-700 hover:text-white rounded-lg border border-zinc-700 transition-colors"
                 >
-                  徹底検証記事を読む 📖
+                  比較記事を読む 📖
                 </Link>
               </div>
             </div>

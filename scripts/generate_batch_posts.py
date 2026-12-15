@@ -338,7 +338,7 @@ AI特有の定型句（「いかがでしたでしょうか」等）は完全禁
             print("  -> Using verified editorial fallback content.")
             data = {
                 "title": top["theme"],
-                "excerpt": f"{top['category']}で清潔感を底上げし、陰キャ・チー牛を脱却するための徹底検証＆比較ガイド。",
+                "excerpt": f"{top['category']}で清潔感を底上げし、陰キャ・チー牛を脱却するための仕様・口コミ比較ガイド。",
                 "intro": top["fallback_intro"],
                 "problemStatement": top["problemStatement"],
                 "conclusion": top["conclusion"]

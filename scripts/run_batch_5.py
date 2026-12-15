@@ -235,7 +235,7 @@ for idx, top in enumerate(NEW_TOPICS):
         })
 
     title = top['theme']
-    excerpt = f'{top["category"]}で清潔感を底上げし、陰キャ・チー牛を脱却するための徹底検証＆比較ガイド。'
+    excerpt = f'{top["category"]}で清潔感を底上げし、陰キャ・チー牛を脱却するための仕様・口コミ比較ガイド。'
     intro = top['fallback_intro']
     problem = top['problemStatement']
     conclusion = top['conclusion']
