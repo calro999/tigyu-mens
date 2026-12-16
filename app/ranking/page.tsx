@@ -2,6 +2,9 @@ import Link from "next/link";
 import { getRankingPosts } from "@/data/posts";
 import type { Metadata } from "next";
 
+export const dynamic = "force-static";
+export const revalidate = 86400;
+
 export const metadata: Metadata = {
   title: "殿堂入りランキング | もうチー牛とは呼ばせない！垢抜けコスメ塾",
   description:
@@ -61,7 +64,7 @@ export default function RankingPage() {
                     </span>
                   </div>
                   <h2 className="ranking-card-title text-base md:text-lg font-bold leading-snug mb-1">
-                    <Link href={`/posts/${post.slug}`} className="hover:text-[#ccff00] transition-colors">
+                    <Link prefetch={false} href={`/posts/${post.slug}`} className="hover:text-[#ccff00] transition-colors">
                       {post.title}
                     </Link>
                   </h2>

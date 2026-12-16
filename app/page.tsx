@@ -3,6 +3,9 @@ import Image from "next/image";
 import { getAllPosts, getRankingPosts } from "@/data/posts";
 import QuickDiagnostic from "@/app/components/QuickDiagnostic";
 
+export const dynamic = "force-static";
+export const revalidate = 86400;
+
 export default function Home() {
   const posts = getAllPosts();
   const heroMain = posts[0] || null;
@@ -17,7 +20,7 @@ export default function Home() {
         <div className="hero-grid">
           {/* メイン特集 */}
           {heroMain && (
-            <Link href={`/posts/${heroMain.slug}`} className="hero-card hero-main">
+            <Link prefetch={false} href={`/posts/${heroMain.slug}`} className="hero-card hero-main">
               <img
                 src={heroMain.heroImage}
                 alt={heroMain.title}
@@ -36,7 +39,7 @@ export default function Home() {
 
           {/* サブ特集1 */}
           {heroSub1 && (
-            <Link href={`/posts/${heroSub1.slug}`} className="hero-card hero-sub">
+            <Link prefetch={false} href={`/posts/${heroSub1.slug}`} className="hero-card hero-sub">
               <img
                 src={heroSub1.heroImage}
                 alt={heroSub1.title}
@@ -56,7 +59,7 @@ export default function Home() {
 
           {/* サブ特集2 */}
           {heroSub2 && (
-            <Link href={`/posts/${heroSub2.slug}`} className="hero-card hero-sub">
+            <Link prefetch={false} href={`/posts/${heroSub2.slug}`} className="hero-card hero-sub">
               <img
                 src={heroSub2.heroImage}
                 alt={heroSub2.title}
@@ -132,7 +135,7 @@ export default function Home() {
 
             <div className="post-list">
               {posts.map((post) => (
-                <Link key={post.slug} href={`/posts/${post.slug}`} className="post-card">
+                <Link prefetch={false} key={post.slug} href={`/posts/${post.slug}`} className="post-card">
                   <div className="post-thumb">
                     <img
                       src={post.heroImage}
@@ -176,7 +179,7 @@ export default function Home() {
                           />
                         </div>
                         <div className="ranking-title flex-1 min-w-0">
-                          <Link href={`/posts/${post.slug}`} className="line-clamp-2 text-xs font-bold hover:text-[#ccff00]">
+                          <Link prefetch={false} href={`/posts/${post.slug}`} className="line-clamp-2 text-xs font-bold hover:text-[#ccff00]">
                             {post.title}
                           </Link>
                         </div>
@@ -269,7 +272,7 @@ export default function Home() {
               <div className="step-content">
                 <span className="step-meta">STEP 01 : FACE & SKIN</span>
                 <h3 className="step-title">
-                  <Link href="/posts/mens-all-in-one-gel-comparison">洗顔と保湿の土台作り（肌荒れ・テカリ撲滅）</Link>
+                  <Link prefetch={false} href="/posts/mens-all-in-one-gel-comparison">洗顔と保湿の土台作り（肌荒れ・テカリ撲滅）</Link>
                 </h3>
                 <p className="step-desc">
                   すべての始まりは肌だ。水洗顔をやめてドラッグストアの洗顔料を選び、乾燥肌・脂性肌別に保湿を徹底しろ。
@@ -283,7 +286,7 @@ export default function Home() {
               <div className="step-content">
                 <span className="step-meta">STEP 02 : EYEBROW & HAIR</span>
                 <h3 className="step-title">
-                  <Link href="/posts/mens-eyebrow-shaping-kit">眉毛デザインと髪型セットの基礎</Link>
+                  <Link prefetch={false} href="/posts/mens-eyebrow-shaping-kit">眉毛デザインと髪型セットの基礎</Link>
                 </h3>
                 <p className="step-desc">
                   顔の印象の8割は眉毛で決まる。ボサボサ眉毛を整えて目力を200%引き上げるセルフカット術と、朝5分のワックス技術を伝授。
@@ -297,7 +300,7 @@ export default function Home() {
               <div className="step-content">
                 <span className="step-meta">STEP 03 : BODY & CLEANLINESS</span>
                 <h3 className="step-title">
-                  <Link href="/posts/mens-body-odor-deodorant-best">姿勢改善と「無臭」エチケット</Link>
+                  <Link prefetch={false} href="/posts/mens-body-odor-deodorant-best">姿勢改善と「無臭」エチケット</Link>
                 </h3>
                 <p className="step-desc">
                   BBクリームを塗る前に姿勢を正せ。猫背・巻き肩を矯正する自宅ストレッチと、香水に頼らない薬用デオドラント習慣で清潔感を完成させろ。

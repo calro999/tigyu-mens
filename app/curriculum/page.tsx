@@ -2,6 +2,9 @@ import Link from "next/link";
 import { getPostBySlug } from "@/data/posts";
 import type { Metadata } from "next";
 
+export const dynamic = "force-static";
+export const revalidate = 86400;
+
 export const metadata: Metadata = {
   title: "基礎カリキュラム | もうチー牛とは呼ばせない！垢抜けコスメ塾",
   description: "脱チー牛のための完全ロードマップ。STEP1スキンケアからSTEP4ニオイ対策まで、迷わず垢抜ける必修カリキュラム。",
@@ -65,7 +68,7 @@ export default function CurriculumPage() {
                   <span className="curriculum-step-badge">{s.step}</span>
                   <span className="curriculum-en-label">{s.tag}</span>
                 </div>
-                <Link href={`/posts/${s.slug}`} className="curriculum-link">
+                <Link prefetch={false} href={`/posts/${s.slug}`} className="curriculum-link">
                   検証記事を読む →
                 </Link>
               </div>

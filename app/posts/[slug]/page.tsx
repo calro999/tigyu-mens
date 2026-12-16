@@ -10,6 +10,10 @@ import ComparisonTable from "@/app/components/ComparisonTable";
 import StickyCtaBar from "@/app/components/StickyCtaBar";
 import type { Metadata } from "next";
 
+export const dynamic = "force-static";
+export const dynamicParams = false;
+export const revalidate = 86400;
+
 interface PageProps {
   params: Promise<{ slug: string }>;
 }

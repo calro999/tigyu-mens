@@ -2,6 +2,8 @@ import Link from "next/link";
 import { getAllPosts } from "@/data/posts";
 import type { Metadata } from "next";
 
+export const revalidate = 86400;
+
 export const metadata: Metadata = {
   title: "メンズコスメ レビュー一覧｜肌質別の検証・比較記事まとめ | 垢抜けコスメ塾",
   description:
@@ -129,7 +131,7 @@ export default async function ReviewsPage({ searchParams }: Props) {
       ) : (
         <div className="post-list">
           {filteredPosts.map((post) => (
-            <Link key={post.slug} href={`/posts/${post.slug}`} className="post-card">
+            <Link prefetch={false} key={post.slug} href={`/posts/${post.slug}`} className="post-card">
               <div className="post-thumb">
                 <img
                   src={post.heroImage}
