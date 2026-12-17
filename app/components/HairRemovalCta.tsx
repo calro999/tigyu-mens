@@ -158,24 +158,6 @@ export function UlikeAir10MaxCta({
   );
 }
 
-export function JovsDoraScrollButton({ compact = false }: { compact?: boolean }) {
-  const cfg = HAIR_REMOVAL_LINKS.jovsDoraScroll;
-  return (
-    <a
-      href={cfg.textUrl}
-      target="_blank"
-      rel="sponsored noopener noreferrer"
-      className={
-        compact
-          ? "inline-flex items-center justify-center px-4 py-2.5 rounded-lg text-xs font-black bg-emerald-400 text-black hover:brightness-110 transition-all whitespace-nowrap"
-          : "inline-flex items-center justify-center px-5 py-3 rounded-lg text-xs sm:text-sm font-black bg-emerald-400 text-black hover:brightness-110 transition-all"
-      }
-    >
-      {compact ? "JOVS公式を見る →" : "JOVS Dora Scroll 公式ページで詳細を見る →"}
-    </a>
-  );
-}
-
 export function Tria4xButton({ compact = false }: { compact?: boolean }) {
   const cfg = HAIR_REMOVAL_LINKS.tria4x;
   return (

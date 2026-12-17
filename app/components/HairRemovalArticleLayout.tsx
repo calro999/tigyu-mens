@@ -242,7 +242,7 @@ export default function HairRemovalArticleLayout({ article }: Props) {
                   {CLUSTER_TITLES.hub} →
                 </div>
                 <p className="text-xs text-zinc-400 mt-1">
-                  Ulike Air 10 Max・ケノン・JOVS Dora Scroll・トリア4X・パナソニック・ブラウンの6機種を公式仕様と総コストで横断比較した総合ガイドへ戻る
+                  Ulike Air 10 Max・ケノン・トリア4X・パナソニック・ブラウンの5機種を公式仕様と総コストで横断比較した総合ガイドへ戻る
                 </p>
               </Link>
             </div>

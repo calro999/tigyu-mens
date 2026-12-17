@@ -15,12 +15,6 @@ export const HAIR_REMOVAL_LINKS = {
     productName: "Ulike Air 10 Max IPL光美容器",
     officialPrice: "69,800円（税込・2026-12-02確認）",
   },
-  jovsDoraScroll: {
-    textUrl: "https://px.a8.net/svt/ejp?a8mat=4BIH37+7KOMXE+5W9E+5YJRM",
-    brand: "JOVS（ジョブズ）",
-    productName: "JOVS Dora Scroll（ドラ スクロール）",
-    officialPrice: "公式サイトで最新価格を確認（2026-12-02確認）",
-  },
   tria4x: {
     textUrl: "https://px.a8.net/svt/ejp?a8mat=4BIH37+7LA2J6+54TM+HVFKY",
     brand: "Tria（トリア）",

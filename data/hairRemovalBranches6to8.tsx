@@ -7,7 +7,7 @@ import { KenonCentralCta, UlikeAir10MaxCta } from "@/app/components/HairRemovalC
 /**
  * マキビシ記事3本（部位・悩み・寿命のロングテール）
  * 事実は公式ページ（ケノン公式ショップ／エムテック／Ulike／トリア）の2026-12-11確認分と、
- * 既存記事で確認済みの公式情報（JOVS・ブラウン）のみを使用。
+ * 既存記事で確認済みの公式情報（ブラウン）のみを使用。
  */
 
 const linkCls = "text-[#ccff00] font-bold hover:underline";
@@ -116,7 +116,7 @@ export const hairRemovalBranch6: HairRemovalClusterArticle = {
     { label: "ブラウン公式FAQ（男性の使用可能部位）", url: "https://www.braun-onlinestore.jp/f/faq", confirmedDate: "2026-12-02" },
   ],
   relatedClusterLinks: [
-    { slug: CLUSTER_SLUGS.hub, badge: "ハブ｜機種比較", title: CLUSTER_TITLES.hub, summary: "VIOだけでなくヒゲ・すね毛まで、主要6機種を部位別に照合した比較ガイド。" },
+    { slug: CLUSTER_SLUGS.hub, badge: "ハブ｜機種比較", title: CLUSTER_TITLES.hub, summary: "VIOだけでなくヒゲ・すね毛まで、主要5機種を部位別に照合した比較ガイド。" },
     { slug: CLUSTER_SLUGS.branch7, badge: "痛み対策", title: CLUSTER_TITLES.branch7, summary: "冷却方式と出力の違いを機種横断で整理。" },
     { slug: CLUSTER_SLUGS.branch3, badge: "総額コスト比較", title: CLUSTER_TITLES.branch3, summary: "VIO・全身を家庭用と医療・サロンで総額比較。" },
   ],
@@ -155,7 +155,6 @@ export const hairRemovalBranch6: HairRemovalClusterArticle = {
           rows={[
             ["ケノン（KE-NON）", "対応（ストロングの用途に「ヒゲやVライン」）", "粘膜は使用禁止部位に列挙", "カートリッジ販売ページ・利用規約"],
             ["Ulike Air 10 Max", "対応（VIOを含む全身をうたう）", "「一部使用できない箇所がある」として取説確認を要請", "公式製品ページの注意書き"],
-            ["JOVS Dora Scroll", "対応（粘膜を除く）", "粘膜は除く", "既存記事で確認済みの公式情報（2026-12-02）"],
             ["トリア 4X", "ビキニラインは使用可", "性器・肛門は使用しない", "公式製品ページのFAQ"],
             ["ブラウン シルクエキスパート", "男性は不可", "男性VIOは対象外", "公式FAQ（2026-12-02）"],
           ]}
@@ -333,10 +332,9 @@ export const hairRemovalBranch7: HairRemovalClusterArticle = {
     { label: "ケノン公式ショップ 仕様詳細（標準構成）", url: "https://xn--rckyc9e.com/spec.html", confirmedDate: "2026-12-11" },
     { label: "Ulike Air 10 Max 公式製品ページ", url: "https://jp.ulike.com/products/air10-max-ipl-hair-removal", confirmedDate: "2026-12-11" },
     { label: "トリア 4X 公式製品ページ（Tria Laser Japan）", url: "https://www.trialaser.co.jp/products/hair-removal-laser-4x", confirmedDate: "2026-12-11" },
-    { label: "JOVS Dora Scroll 公式プレスリリース（オーラムテック）", url: "https://aurumtech.co.jp/news/jovsdorascroll", confirmedDate: "2026-12-02" },
   ],
   relatedClusterLinks: [
-    { slug: CLUSTER_SLUGS.hub, badge: "ハブ｜機種比較", title: CLUSTER_TITLES.hub, summary: "冷却方式を含めて主要6機種を公式仕様で比較。" },
+    { slug: CLUSTER_SLUGS.hub, badge: "ハブ｜機種比較", title: CLUSTER_TITLES.hub, summary: "冷却方式を含めて主要5機種を公式仕様で比較。" },
     { slug: CLUSTER_SLUGS.branch4, badge: "ケノンの使い方", title: CLUSTER_TITLES.branch4, summary: "ケノンに絞った照射範囲・レベル・冷やし方。" },
     { slug: CLUSTER_SLUGS.branch6, badge: "VIOの可否", title: CLUSTER_TITLES.branch6, summary: "粘膜は不可という線引きと部位別の照合。" },
   ],
@@ -366,7 +364,7 @@ export const hairRemovalBranch7: HairRemovalClusterArticle = {
           head={["方式", "代表機種", "公式が案内する内容", "手間", "向く人"]}
           rows={[
             ["保冷剤で手動冷却", "ケノン", "使用前後に保冷剤で10秒程度冷やす。クーリングパック2個が標準付属", "多い。毎回の冷却工程が発生", "照射寿命やカートリッジ交換を重視し、手順を固定できる人"],
-            ["サファイア冷感（本体冷却）", "Ulike Air 10 Max／JOVS Dora Scroll", "Ulikeは電源投入から3分で冷却面が-5℃になる設計で保冷剤不要と案内。JOVSは冷感3℃", "少ない。連続して照射できる", "冷却作業が面倒で続かなくなるのが不安な人"],
+            ["サファイア冷感（本体冷却）", "Ulike Air 10 Max", "Ulikeは電源投入から3分で冷却面が-5℃になる設計で保冷剤不要と案内", "少ない。連続して照射できる", "冷却作業が面倒で続かなくなるのが不安な人"],
             ["ジェル併用（冷却機能なし）", "トリア 4X", "照射前後にスージングジェルを塗る。冷却機能はなし", "中程度。ジェルの塗布が必要", "狭い範囲をレーザーでケアしたい人（ただし太いヒゲは非推奨）"],
           ]}
         />
@@ -511,7 +509,7 @@ export const hairRemovalBranch8: HairRemovalClusterArticle = {
     },
     {
       q: "ブラウンや他の機種の寿命も同じ見方でいいですか？",
-      a: "見方は同じですが、数値は機種ごとに公式ページで確認してください。本記事では、確認できたUlike・ケノン・JOVSの数値だけを使っています。",
+      a: "見方は同じですが、数値は機種ごとに公式ページで確認してください。本記事では、確認できたUlike・ケノンの数値だけを使っています。",
     },
   ],
   sources: [
@@ -521,10 +519,9 @@ export const hairRemovalBranch8: HairRemovalClusterArticle = {
     { label: "ケノン公式 メーカー1年保証について", url: "https://xn--rckyc9e.com/warranty.html", confirmedDate: "2026-12-11" },
     { label: "Ulike Air 10 Max 公式製品ページ（最大照射回数・1回あたりの発数の前提）", url: "https://jp.ulike.com/products/air10-max-ipl-hair-removal", confirmedDate: "2026-12-11" },
     { label: "トリア 4X 公式製品ページ（Tria Laser Japan）", url: "https://www.trialaser.co.jp/products/hair-removal-laser-4x", confirmedDate: "2026-12-11" },
-    { label: "JOVS Dora Scroll 公式プレスリリース（オーラムテック）", url: "https://aurumtech.co.jp/news/jovsdorascroll", confirmedDate: "2026-12-02" },
   ],
   relatedClusterLinks: [
-    { slug: CLUSTER_SLUGS.hub, badge: "ハブ｜機種比較", title: CLUSTER_TITLES.hub, summary: "寿命とコストを含めて主要6機種を比較。" },
+    { slug: CLUSTER_SLUGS.hub, badge: "ハブ｜機種比較", title: CLUSTER_TITLES.hub, summary: "寿命とコストを含めて主要5機種を比較。" },
     { slug: CLUSTER_SLUGS.branch3, badge: "総額コスト比較", title: CLUSTER_TITLES.branch3, summary: "家庭用と医療・サロンの総額を部位別に比較。" },
     { slug: CLUSTER_SLUGS.branch5, badge: "中古リスク", title: CLUSTER_TITLES.branch5, summary: "中古だと保証もカートリッジ購入も困る理由。" },
   ],
@@ -610,7 +607,7 @@ export const hairRemovalBranch8: HairRemovalClusterArticle = {
           単価だけを見ると、スーパープレミアム2が圧倒的に安く、ストロングやエクストララージは1発あたりが高くなります。ストロングは出力が強く照射面積が小さいため、「頑固に残った部分に絞って使う」という公式の位置づけです。全体をストロングで照射するのは、コスト面でも現実的ではありません。
         </p>
         <p>
-          交換型と一体型の違いは、寿命が来たときの対応にあります。ケノンは標準付属のスーパープレミアム2が寿命を迎えても、交換用カートリッジ（20,200円）を購入すれば本体を使い続けられます。ただし、公式は追加カートリッジの購入に本体の購入履歴が関わる場合があると案内しています。この点は、フリマアプリなどで買った中古品では困りやすい部分です。一体型のUlikeやJOVSは、本体寿命が来たら買い替えです。
+          交換型と一体型の違いは、寿命が来たときの対応にあります。ケノンは標準付属のスーパープレミアム2が寿命を迎えても、交換用カートリッジ（20,200円）を購入すれば本体を使い続けられます。ただし、公式は追加カートリッジの購入に本体の購入履歴が関わる場合があると案内しています。この点は、フリマアプリなどで買った中古品では困りやすい部分です。一体型のUlikeは、本体寿命が来たら買い替えです。
         </p>
         <p>
           総額の議論を医療脱毛やサロンまで広げると、ヒゲ・全身・VIOで結論が変わります。部位別の比較は

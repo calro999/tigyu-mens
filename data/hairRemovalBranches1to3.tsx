@@ -4,7 +4,6 @@ import { CLUSTER_SLUGS, CLUSTER_TITLES, HAIR_REMOVAL_LINKS } from "@/data/hairRe
 import {
   KenonCentralCta,
   UlikeAir10MaxCta,
-  JovsDoraScrollButton,
   Tria4xButton,
 } from "@/app/components/HairRemovalCta";
 
@@ -548,7 +547,7 @@ export const hairRemovalBranch3: HairRemovalClusterArticle = {
   toc: [
     { id: "sec-cost-conclusion", label: "結論：ヒゲだけなら医療、全身＋VIOなら家庭用が安い" },
     { id: "sec-total-table", label: "部位別 総額シミュレーション比較表（2026-12-02確認）" },
-    { id: "sec-device-compare", label: "家庭用4機種（Ulike・ケノン・JOVS・トリア）の初期費用比較" },
+    { id: "sec-device-compare", label: "家庭用3機種（Ulike・ケノン・トリア）の初期費用比較" },
     { id: "sec-summary-cta", label: "全身＋VIOを自宅で完結させるおすすめの選び方" },
   ],
   faqs: [
@@ -684,10 +683,10 @@ export const hairRemovalBranch3: HairRemovalClusterArticle = {
       <section id="sec-device-compare" className="space-y-4">
         <h2 className="section-headline">
           <span>🛒</span>
-          全身＋VIOを自宅でケアする場合の4機種比較
+          全身＋VIOを自宅でケアする場合の3機種比較
         </h2>
         <p>
-          全身＋VIOを約35万円の医療脱毛ではなく、約6〜9万円の家庭用脱毛器で済ませる場合の主要4機種（Ulike Air 10 Max／ケノン／JOVS Dora Scroll／トリア4X）の比較です。
+          全身＋VIOを約35万円の医療脱毛ではなく、約6〜9万円の家庭用脱毛器で済ませる場合の主要3機種（Ulike Air 10 Max／ケノン／トリア4X）の比較です。
         </p>
         <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800 space-y-2 text-xs sm:text-sm text-zinc-300 leading-relaxed">
           <h3 className="text-sm sm:text-base font-extrabold text-white">
@@ -849,11 +848,6 @@ export const hairRemovalBranch3: HairRemovalClusterArticle = {
             <div className="font-bold text-white">ケノン（79,800円）</div>
             <p className="text-xs text-zinc-300">国産・カートリッジ交換式で家族シェアや長期運用に強い。</p>
             <KenonCentralCta compact />
-          </div>
-          <div className="p-4 rounded-xl bg-zinc-900/70 border border-emerald-500/40 space-y-2">
-            <div className="font-bold text-white">JOVS Dora Scroll（公式サイトで最新価格を確認）</div>
-            <p className="text-xs text-zinc-300">約295gの軽量ボディ＋冷感3℃。スクロール連続照射で全身を手早くケアしたい方向け。</p>
-            <JovsDoraScrollButton compact />
           </div>
           <div className="p-4 rounded-xl bg-zinc-900/70 border border-sky-500/40 space-y-2">
             <div className="font-bold text-white">トリア 4X（89,000円）</div>

@@ -4,7 +4,6 @@ import { CLUSTER_SLUGS, CLUSTER_TITLES, HAIR_REMOVAL_LINKS } from "@/data/hairRe
 import {
   KenonCentralCta,
   UlikeAir10MaxCta,
-  JovsDoraScrollButton,
   Tria4xButton,
 } from "@/app/components/HairRemovalCta";
 
@@ -12,7 +11,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
   slug: CLUSTER_SLUGS.hub,
   title: CLUSTER_TITLES.hub,
   excerpt:
-    "家庭用脱毛器は「どれも同じ」ではない。Ulike Air 10 Max・ケノン・JOVS Dora Scroll・トリア4X・パナソニック光エステ・ブラウンの6機種について、公式仕様書・取扱説明書・公式FAQを全部読み、男性のヒゲ・VIO・すね毛への対応可否と総コストを照合した完全比較ガイド。",
+    "家庭用脱毛器は「どれも同じ」ではない。Ulike Air 10 Max・ケノン・トリア4X・パナソニック光エステ・ブラウンの5機種について、公式仕様書・取扱説明書・公式FAQを全部読み、男性のヒゲ・VIO・すね毛への対応可否と総コストを照合した完全比較ガイド。",
   category: "ボディ・姿勢改善",
   categoryEn: "body-posture",
   date: "2026-12-02",
@@ -26,7 +25,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
     { id: "sec-conclusion", label: "【結論】目的・部位別に選ぶべき家庭用脱毛器はこれ" },
     { id: "sec-part-table", label: "部位別（ヒゲ／VIO／すね毛・腕）公式対応・おすすめ早見表" },
     { id: "sec-4axes", label: "失敗しないメンズ家庭用脱毛器の選び方4軸" },
-    { id: "sec-models", label: "主要6機種の公式仕様・取説照合＆徹底解説" },
+    { id: "sec-models", label: "主要5機種の公式仕様・取説照合＆徹底解説" },
     { id: "sec-cost-summary", label: "家庭用 vs 医療脱毛 vs サロン｜総額コスト比較の要約" },
     { id: "sec-deep-dive", label: "悩み別にさらに詳しく読む（VIO・痛み・寿命）" },
     { id: "sec-used-warning", label: "【注意】ケノンなど家庭用脱毛器の中古購入が危険な理由" },
@@ -38,7 +37,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
     },
     {
       q: "ブラウンのシルクエキスパート（Pro5 / Pro7）は男性のヒゲやVIOにも使えますか？",
-      a: "使えません。ブラウン公式FAQおよび取扱説明書の規定上、男性の使用可能部位は「鎖骨より下（胸・背中・腕・お腹・脚など）」に限定されており、男性のヒゲ・顔・首および男性VIOは公式の使用対象外（使用不可）と明記されています（2026-12-02確認）。ヒゲやVIOをケアしたい男性は、公式にメンズのヒゲ・VIO対応を明記しているUlike Air 10 Maxやケノン、JOVS Dora Scroll等を選ぶ必要があります。",
+      a: "使えません。ブラウン公式FAQおよび取扱説明書の規定上、男性の使用可能部位は「鎖骨より下（胸・背中・腕・お腹・脚など）」に限定されており、男性のヒゲ・顔・首および男性VIOは公式の使用対象外（使用不可）と明記されています（2026-12-02確認）。ヒゲやVIOをケアしたい男性は、公式にメンズのヒゲ・VIO対応を明記しているUlike Air 10 Maxやケノン等を選ぶ必要があります。",
     },
     {
       q: "ケノンは本体付属のスーパープレミアム2だけでヒゲのムダ毛ケアができますか？",
@@ -46,7 +45,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
     },
     {
       q: "保冷剤で冷やすのが面倒な場合、どの機種を選べばいいですか？",
-      a: "照射面そのものが冷却されるサファイア冷感技術を搭載した「Ulike Air 10 Max」または「JOVS Dora Scroll」が適しています。ケノンやトリア4Xは照射前後に保冷剤等で肌を冷やす手順が必要ですが、サファイア冷感搭載機であれば保冷剤を持ち替える手間を省きながら連続照射を進められます。",
+      a: "照射面そのものが冷却されるサファイア冷感技術を搭載した「Ulike Air 10 Max」が適しています。ケノンやトリア4Xは照射前後に保冷剤等で肌を冷やす手順が必要ですが、サファイア冷感搭載機であれば保冷剤を持ち替える手間を省きながら連続照射を進められます。",
     },
     {
       q: "口コミで多い「家庭用脱毛器で後悔したパターン」は何ですか？",
@@ -84,11 +83,6 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
     {
       label: "株式会社エムテック（ケノン製造元）利用規約・使用方法・Q&A",
       url: "https://mteck.jp/attention/",
-      confirmedDate: "2026-12-02",
-    },
-    {
-      label: "JOVS Dora Scroll 公式プレスリリース（オーラムテック）",
-      url: "https://aurumtech.co.jp/news/jovsdorascroll",
       confirmedDate: "2026-12-02",
     },
     {
@@ -184,7 +178,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
           男性が家庭用脱毛器（家庭用光美容器・家庭用レーザー）を選ぶとき、最も多い失敗は「有名だから」「口コミが多いから」という理由だけで購入し、<strong>自分のケアしたい部位（特にヒゲ・VIO）に公式対応していなかった</strong>り、<strong>冷却や照射の手間が重すぎて途中で使わなくなる</strong>ケースです。
         </p>
         <p>
-          本記事では、主要6機種（Ulike Air 10 Max／ケノン／JOVS Dora Scroll／トリア4X／パナソニック スムースエピ／ブラウン シルクエキスパート）の公式仕様書・取扱説明書・公式FAQ（2026-12-02確認）をすべて照合し、総コストと口コミの傾向を整理しました。最初に結論をお伝えします。
+          本記事では、主要5機種（Ulike Air 10 Max／ケノン／トリア4X／パナソニック スムースエピ／ブラウン シルクエキスパート）の公式仕様書・取扱説明書・公式FAQ（2026-12-02確認）をすべて照合し、総コストと口コミの傾向を整理しました。最初に結論をお伝えします。
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-5">
@@ -214,22 +208,9 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
             <KenonCentralCta compact />
           </div>
 
-          <div className="p-4 rounded-xl bg-zinc-900/80 border border-emerald-500/40">
-            <div className="text-xs font-black text-emerald-400 mb-1">
-              3. 軽量・高コスパで冷却付きモデルを選びたいなら
-            </div>
-            <h3 className="text-base font-extrabold text-white mb-2">
-              JOVS Dora Scroll（約295g・冷感3℃・21.6J）
-            </h3>
-            <p className="text-xs text-zinc-300 leading-relaxed mb-3">
-              公式サイトで最新価格を確認（2026-12-02確認）。約295gの軽量ボディに冷感3℃のサファイア冷却と最大21.6JのHIPL方式を搭載し、顔・VIO・全身に対応。腕や脚を滑らせるようにケアしたい人に向いています。
-            </p>
-            <JovsDoraScrollButton compact />
-          </div>
-
           <div className="p-4 rounded-xl bg-zinc-900/80 border border-sky-500/40">
             <div className="text-xs font-black text-sky-400 mb-1">
-              4. 照射範囲が狭くてもレーザー式にこだわるなら
+              3. 照射範囲が狭くてもレーザー式にこだわるなら
             </div>
             <h3 className="text-base font-extrabold text-white mb-2">
               トリア 4X（ダイオードレーザー・89,000円）
@@ -287,15 +268,6 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
                 <td className="p-3">79,800円（税込）</td>
               </tr>
               <tr>
-                <td className="p-3 font-bold text-emerald-400">JOVS Dora Scroll</td>
-                <td className="p-3">HIPL（最大21.6J・6段階）</td>
-                <td className="p-3">◎ サファイア冷感（3℃設計）</td>
-                <td className="p-3 font-bold text-emerald-400">○ 対応</td>
-                <td className="p-3 font-bold text-emerald-400">○ 対応（粘膜除く）</td>
-                <td className="p-3 font-bold text-emerald-400">○ 対応</td>
-                <td className="p-3">公式サイトで最新価格を確認</td>
-              </tr>
-              <tr>
                 <td className="p-3 font-bold text-sky-400">トリア 4X</td>
                 <td className="p-3">ダイオードレーザー（5段階）</td>
                 <td className="p-3">✕ なし（保冷剤等で冷却）</td>
@@ -331,7 +303,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
 
         <div className="p-4 rounded-xl bg-zinc-900/60 border border-zinc-800 space-y-3">
           <h3 className="text-sm sm:text-base font-extrabold text-white">
-            主要6機種の詳細スペック照合（重量・照射回数・照射スピード・電源方式）
+            主要5機種の詳細スペック照合（重量・照射回数・照射スピード・電源方式）
           </h3>
           <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
             部位別の対応可否に加えて、実際の使いやすさを左右するのが「本体の重さ」「電源方式（コード式か充電式か）」「照射間隔（スピード）」「照射寿命」です。2026-12-02時点で各メーカー公式サイト・取扱説明書に公開されている仕様を以下に整理しました。
@@ -363,13 +335,6 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
                   <td className="p-2.5">コード式（据置型） / タッチセンサー</td>
                 </tr>
                 <tr>
-                  <td className="p-2.5 font-bold text-emerald-400">JOVS Dora Scroll</td>
-                  <td className="p-2.5">約295g</td>
-                  <td className="p-2.5">約50万発</td>
-                  <td className="p-2.5">最短0.25秒間隔 / 6段階調整</td>
-                  <td className="p-2.5">コード式 / 波長560〜1200nm</td>
-                </tr>
-                <tr>
                   <td className="p-2.5 font-bold text-sky-400">トリア 4X</td>
                   <td className="p-2.5">約548g</td>
                   <td className="p-2.5">バッテリー式</td>
@@ -394,7 +359,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
             </table>
           </div>
           <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
-            スペック表から分かる通り、<strong>「手に持つ部分の軽さ」ではケノンのハンドピース（約120g）やJOVS Dora Scroll（約295g）、Ulike Air 10 Max（約355g）が優秀</strong>です。一方、ケノンは本体が据え置き型（総重量約1.87kg）のため、毎回デスクや洗面台に本体を置いて電源コードをつなぐスペースが必要になります。サッと取り出してそのまま使いたい場合はハンディ型のUlikeやJOVSが取り回しやすく、リビングや自室に定位置を作って腰を据えてケアするならケノンが向いています。
+            スペック表から分かる通り、<strong>「手に持つ部分の軽さ」ではケノンのハンドピース（約120g）やUlike Air 10 Max（約355g）が優秀</strong>です。一方、ケノンは本体が据え置き型（総重量約1.87kg）のため、毎回デスクや洗面台に本体を置いて電源コードをつなぐスペースが必要になります。サッと取り出してそのまま使いたい場合はハンディ型のUlikeが取り回しやすく、リビングや自室に定位置を作って腰を据えてケアするならケノンが向いています。
           </p>
         </div>
       </section>
@@ -415,7 +380,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
               軸1：出力方式とパワー（IPL / USPL / レーザー）
             </h3>
             <p className="text-sm text-zinc-300 leading-relaxed">
-              家庭用には大きく分けてフラッシュ式（IPL／HIPL／USPL）とレーザー式があります。フラッシュ式は照射面積が広く全身をスピーディに処理できるのが強みで、Ulike Air 10 Maxの最大28J（ダブルランプ）やJOVS Dora Scrollの最大21.6J、ケノンの独自USPLなどが代表格です。一方、トリア4Xのようなダイオードレーザーは照射口が直径1.0cmと小さい代わりに、ピンポイントで強いエネルギーを届ける設計になっています。
+              家庭用には大きく分けてフラッシュ式（IPL／HIPL／USPL）とレーザー式があります。フラッシュ式は照射面積が広く全身をスピーディに処理できるのが強みで、Ulike Air 10 Maxの最大28J（ダブルランプ）やケノンの独自USPLなどが代表格です。一方、トリア4Xのようなダイオードレーザーは照射口が直径1.0cmと小さい代わりに、ピンポイントで強いエネルギーを届ける設計になっています。
             </p>
           </div>
 
@@ -424,7 +389,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
               軸2：冷却機能（サファイア冷感 vs 保冷剤）
             </h3>
             <p className="text-sm text-zinc-300 leading-relaxed">
-              楽天やAmazonの口コミを集計すると、家庭用脱毛器を途中でやめてしまう最大の理由は「痛み」と「準備の面倒さ」です。ヒゲやVIOは毛が密集しているため熱さや痛みを感じやすく、ケノンやトリア4Xでは照射前後に保冷剤で10秒ほど肌を冷やす手間がかかります。これに対し、Ulike Air 10 MaxやJOVS Dora Scroll、パナソニック ES-WG0Bは照射面自体が冷える構造のため、保冷剤を用意する手間を省いてケアを続けやすいのが大きな違いです。
+              楽天やAmazonの口コミを集計すると、家庭用脱毛器を途中でやめてしまう最大の理由は「痛み」と「準備の面倒さ」です。ヒゲやVIOは毛が密集しているため熱さや痛みを感じやすく、ケノンやトリア4Xでは照射前後に保冷剤で10秒ほど肌を冷やす手間がかかります。これに対し、Ulike Air 10 Maxやパナソニック ES-WG0Bは照射面自体が冷える構造のため、保冷剤を用意する手間を省いてケアを続けやすいのが大きな違いです。
             </p>
           </div>
 
@@ -442,7 +407,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
               軸4：照射寿命と総コスト（カートリッジ交換 vs 本体使い切り）
             </h3>
             <p className="text-sm text-zinc-300 leading-relaxed">
-              1台あたりの照射回数は、Ulike Air 10 Maxが最大約90万発、JOVS Dora Scrollが約50万発、ケノンのスーパープレミアム2がLv.10で約50万発（Lv.1で300万発）と、いずれも1人〜家族での長期ケアに十分な寿命を備えています。ケノンはカートリッジ交換式のため、将来的にカートリッジを買い足したり（例：ストロング10,000円・税込）、家族で衛生的にヘッドを分けたりできる点が特徴です。
+              1台あたりの照射回数は、Ulike Air 10 Maxが最大約90万発、ケノンのスーパープレミアム2がLv.10で約50万発（Lv.1で300万発）と、いずれも1人〜家族での長期ケアに十分な寿命を備えています。ケノンはカートリッジ交換式のため、将来的にカートリッジを買い足したり（例：ストロング10,000円・税込）、家族で衛生的にヘッドを分けたりできる点が特徴です。
             </p>
           </div>
         </div>
@@ -452,7 +417,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
       <section id="sec-models" className="space-y-6">
         <h2 className="section-headline">
           <span>🔬</span>
-          主要6機種の公式仕様・取説照合＆徹底解説
+          主要5機種の公式仕様・取説照合＆徹底解説
         </h2>
 
         {/* 1. Ulike Air 10 Max */}
@@ -505,29 +470,11 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
           />
         </div>
 
-        {/* 3. JOVS Dora Scroll */}
-        <div className="p-5 rounded-xl bg-zinc-900/70 border border-emerald-500/40 space-y-3">
-          <div className="flex items-center justify-between flex-wrap gap-2">
-            <h3 className="text-lg font-extrabold text-white">
-              3. JOVS Dora Scroll（ジョブズ ドラ スクロール）
-            </h3>
-            <span className="text-xs font-bold text-emerald-400 bg-zinc-950 px-2.5 py-1 rounded border border-emerald-500/40">
-              公式サイトで最新価格を確認（2026-12-02確認）
-            </span>
-          </div>
-          <p className="text-sm text-zinc-300 leading-relaxed">
-            約295gという軽量コンパクトな筐体に、最大21.6JのHIPL方式・冷感3℃のサファイア冷却・最短0.25秒間隔のスクロール連続照射を詰め込んだモデルです（照射回数約50万発、6段階出力調整）。顔（ヒゲ含む）・VIO・全身に対応しており、サファイア冷却付きの軽量モデルを選びたい男性に適しています（最新価格は公式サイトをご確認ください）。
-          </p>
-          <div className="pt-2">
-            <JovsDoraScrollButton />
-          </div>
-        </div>
-
-        {/* 4. トリア 4X */}
+        {/* 3. トリア 4X */}
         <div className="p-5 rounded-xl bg-zinc-900/70 border border-sky-500/40 space-y-3">
           <div className="flex items-center justify-between flex-wrap gap-2">
             <h3 className="text-lg font-extrabold text-white">
-              4. トリア 4X（パーソナルレーザー脱毛器 4X）
+              3. トリア 4X（パーソナルレーザー脱毛器 4X）
             </h3>
             <span className="text-xs font-bold text-sky-400 bg-zinc-950 px-2.5 py-1 rounded border border-sky-500/40">
               公式価格：89,000円（税込・2026-12-02確認）
@@ -541,10 +488,10 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
           </div>
         </div>
 
-        {/* 5 & 6. パナソニック・ブラウン（比較の物差し） */}
+        {/* 4 & 5. パナソニック・ブラウン（比較の物差し） */}
         <div className="p-5 rounded-xl bg-zinc-950 border border-zinc-800 space-y-4">
           <h3 className="text-base sm:text-lg font-extrabold text-white">
-            5・6. 比較の物差し：パナソニック「スムースエピ」とブラウン「シルクエキスパート」
+            4・5. 比較の物差し：パナソニック「スムースエピ」とブラウン「シルクエキスパート」
           </h3>
           <div className="space-y-3 text-sm text-zinc-300 leading-relaxed">
             <p>
@@ -609,7 +556,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
               <ul className="list-disc list-inside space-y-1.5 leading-relaxed">
                 <li>「最初の1ヶ月で劇的に変わると思わず、週1回を半年〜1年続ける前提で始めた」</li>
                 <li>「ヒゲだけでなく、すね毛・腕毛・VIOなど複数部位をまとめてケアし、1台で元を取った感覚がある」</li>
-                <li>「UlikeやJOVSのようなサファイア冷感機能付きを選び、保冷剤を用意する手間を省いたことで習慣化できた」</li>
+                <li>「Ulikeのようなサファイア冷感機能付きを選び、保冷剤を用意する手間を省いたことで習慣化できた」</li>
                 <li>「ケノンの場合は週末の風呂上がりなど、決まった時間に保冷剤と一緒に使うルーティンを固定した」</li>
               </ul>
             </div>
@@ -636,7 +583,7 @@ export const hairRemovalHubArticle: HairRemovalClusterArticle = {
             </li>
             <li>
               <strong>Q2. 毎回「保冷剤で10秒冷やす→照射→冷やす」の作業を苦にせず続けられるか？</strong><br />
-              → 面倒に感じるなら、照射面自体が冷えるサファイア冷感技術搭載の<strong>Ulike Air 10 Max</strong>（最大28J・69,800円）または<strong>JOVS Dora Scroll</strong>（冷感3℃・21.6J）を選ぶのが合理的です。
+              → 面倒に感じるなら、照射面自体が冷えるサファイア冷感技術搭載の<strong>Ulike Air 10 Max</strong>（最大28J・69,800円）を選ぶのが合理的です。
             </li>
             <li>
               <strong>Q3. 国産・カートリッジ交換式で家族シェアや長期運用を重視するか？</strong><br />
