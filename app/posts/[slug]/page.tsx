@@ -772,10 +772,10 @@ export default async function PostPage({ params }: PageProps) {
 
             <div className="callout-box">
               <span className="callout-title">
-                迷ったらまずは「乾燥肌」または「オイリー肌」の自分に合う方を1つだけ試すこと！
+                迷ったら、まず自分の条件に合う候補を1つに絞って確認すること
               </span>
               <span className="callout-text">
-                完璧を目指さず、1つルーティンに加えるだけで清潔感は5割増しになります。
+                価格や表示だけでなく、サイズや条件が自分の使い方に合うかを見て選んでください。
               </span>
             </div>
           </section>
