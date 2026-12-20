@@ -421,8 +421,12 @@ export default async function PostPage({ params }: PageProps) {
               {post.selectionCriteria && post.selectionCriteria.length > 0 && (
                 <a href="#sec-criteria">2. 失敗しない選び方</a>
               )}
-              <a href="#sec-compare">3. 厳選4選比較表</a>
-              <a href="#sec-deepdive">4. 徹底解剖レビュー</a>
+              {post.comparisonTable.length > 0 && (
+                <>
+                  <a href="#sec-compare">3. 厳選4選比較表</a>
+                  <a href="#sec-deepdive">4. 徹底解剖レビュー</a>
+                </>
+              )}
               {post.usageSteps && post.usageSteps.length > 0 && (
                 <a href="#sec-routine">5. 効果倍増の使い方</a>
               )}
@@ -543,6 +547,7 @@ export default async function PostPage({ params }: PageProps) {
           </div>
 
           {/* 各アイテムの深掘り詳細レビューセクション */}
+          {post.comparisonTable.length > 0 && (
           <section id="sec-deepdive" className="article-section">
             <h2 className="section-headline">
               <span>🔍</span>
@@ -619,6 +624,7 @@ export default async function PostPage({ params }: PageProps) {
               ))}
             </div>
           </section>
+          )}
 
           {/* 注目ポイント・詳細ビジュアル解説セクション */}
           {post.featureSections && post.featureSections.length > 0 && (
