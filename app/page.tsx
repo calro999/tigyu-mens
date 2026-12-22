@@ -118,6 +118,15 @@ export default function Home() {
       {/* 30秒・悩み別 最短即決ナビゲーション */}
       <QuickDiagnostic />
 
+      {/* HTC VIVEE PR特集枠 2026-12-22 */}
+      <section className="container" data-vivee-funnel-20261222="1" style={{ marginTop: "28px" }}>
+        <Link prefetch={false} href="/posts/mens-desk-ai-partner-htc-vivee" style={{ display: "block", border: "1px solid var(--border-color, #2a313c)", borderRadius: "12px", padding: "20px 22px", background: "var(--card-bg, #1a1e24)" }}>
+          <span style={{ fontSize: "0.78rem", fontWeight: 800, letterSpacing: "0.08em" }}>【PR】DESK GADGET 特集</span>
+          <h2 style={{ fontSize: "1.15rem", fontWeight: 800, margin: "8px 0" }}>スマホの音声AIは使わないのに、机に置ける相棒なら気になる男へ</h2>
+          <p style={{ fontSize: "0.92rem", lineHeight: 1.8, margin: 0 }}>表情があって、なでると反応する手のひらAI・HTC VIVEE（本体19,900円・18歳以上・専用アプリ＋スマホ必須・IPX4）。スマートスピーカーやスマホAIとの違い、色選び、価格の納得感を公式仕様ベースで正直に整理した。ギフト向きかどうかも含めて確認を。</p>
+        </Link>
+      </section>
+
       {/* メインコンテンツ ＆ サイドバー */}
       <section className="container" id="latest">
         <div className="content-wrapper">
