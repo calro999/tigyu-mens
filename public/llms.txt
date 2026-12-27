@@ -22,3 +22,4 @@
 - [年末年始の帰省、何泊分を持っていく？メンズトラベルスキンケアは日数と髭剃りで分ける](https://tigyu-mens.vercel.app/posts/mens-travel-skincare-trial-set-pouch): 1泊・2〜3泊・4泊以上の量の目安、足りない工程の見分け方、髭剃りと写真の日の順番、出発前に試す理由
 - [年末年始に髭を剃ると頬がヒリヒリする…アフターシェーブはしみる日と乾く日でどう分ける？](https://tigyu-mens.vercel.app/posts/mens-after-shave-lotion-calm): 帰省前夜・当日朝・忘年会翌朝の場面別、エタノールと香料の表示、保湿の重ね方
 - [年末年始の写真で唇の皮むけが目立つ…メンズカラーリップは荒れた日と血色だけ足したい日でどう分ける？](https://tigyu-mens.vercel.app/posts/mens-winter-lip-balm-tint-chapped): 荒れた日と血色だけ足したい日の分け方、写真・食事の塗り直し
+- [出勤前の雪かきで腰が終わる。押すだけの家庭用除雪機は男一人で足りる？](https://tigyu-mens.vercel.app/posts/mens-morning-snow-shoveling-back-pain-electric-snow-blower): PR：朝の雪かきで腰を痛め、汗だくで出勤する男へ。家庭用電動除雪機4種を腰負担の軽さ順に、重さ・除雪幅・電源・価格目安で比べました。公式仕様ベースで、向かない雪と安全注意も明記します。
