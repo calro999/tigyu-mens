@@ -9,6 +9,7 @@ import HairRemovalArticleLayout from "@/app/components/HairRemovalArticleLayout"
 import ComparisonTable from "@/app/components/ComparisonTable";
 import StickyCtaBar from "@/app/components/StickyCtaBar";
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 
 export const dynamic = "force-static";
 export const dynamicParams = false;
@@ -134,6 +135,40 @@ function renderLinkedText(text?: string) {
       </a>
     );
   });
+}
+
+
+function renderFeatureBody(text?: string) {
+  if (!text) return null;
+  const lines = text.split("\n");
+  const blocks: ReactNode[] = [];
+  let i = 0;
+  let key = 0;
+  while (i < lines.length) {
+    const line = lines[i].trim();
+    if (!line) { i++; continue; }
+    if (line.startsWith("|") && i + 1 < lines.length && /^\|[\s:|-]+\|$/.test(lines[i + 1].trim())) {
+      const header = line.split("|").slice(1, -1).map((c) => c.trim());
+      const rows: string[][] = [];
+      i += 2;
+      while (i < lines.length && lines[i].trim().startsWith("|")) {
+        rows.push(lines[i].trim().split("|").slice(1, -1).map((c) => c.trim()));
+        i++;
+      }
+      blocks.push(
+        <div key={key++} style={{ overflowX: "auto", margin: "14px 0" }}>
+          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.92rem", lineHeight: 1.6 }}>
+            <thead><tr>{header.map((h, j) => (<th key={j} style={{ border: "1px solid var(--border-color, #334155)", padding: "8px", textAlign: "left" }}>{renderLinkedText(h)}</th>))}</tr></thead>
+            <tbody>{rows.map((r, ri) => (<tr key={ri}>{r.map((c, j) => (<td key={j} style={{ border: "1px solid var(--border-color, #334155)", padding: "8px", verticalAlign: "top" }}>{renderLinkedText(c)}</td>))}</tr>))}</tbody>
+          </table>
+        </div>
+      );
+      continue;
+    }
+    blocks.push(<p key={key++} style={{ fontSize: "0.98rem", lineHeight: "1.8", color: "var(--text-secondary, #cbd5e1)", marginBottom: "12px" }}>{renderLinkedText(line)}</p>);
+    i++;
+  }
+  return blocks;
 }
 
 export default async function PostPage({ params }: PageProps) {
@@ -648,9 +683,9 @@ export default async function PostPage({ params }: PageProps) {
                     <h3 style={{ fontSize: "1.2rem", fontWeight: "bold", color: "var(--text-primary, #fff)", marginBottom: "14px", display: "flex", alignItems: "center", gap: "8px" }}>
                       <span style={{ color: "var(--brand-accent, #ff5722)", fontWeight: "900" }}>0{i + 1}.</span> {sec.title}
                     </h3>
-                    <p style={{ fontSize: "0.98rem", lineHeight: "1.8", color: "var(--text-secondary, #cbd5e1)", marginBottom: (sec.imageUrl || sec.imageGallery) ? "20px" : "0" }}>
-                      {sec.body}
-                    </p>
+                    <div style={{ marginBottom: (sec.imageUrl || sec.imageGallery) ? "20px" : "0" }}>
+                      {renderFeatureBody(sec.body)}
+                    </div>
                     {sec.imageGallery && sec.imageGallery.length > 0 && (
                       <div style={{ margin: "16px 0" }}>
                         <div style={{ display: "flex", gap: "12px", overflowX: "auto", padding: "10px 4px", WebkitOverflowScrolling: "touch" }}>
