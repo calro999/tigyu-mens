@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "メンズコスメ初心者の垢抜けロードマップ｜ゼロから始める垢抜けコスメ塾（チー牛卒業）",
-    description: "男の劇的垢抜け検証メディア。チー牛脱却のための肌質別比較＆最短ロードマップ。",
+    description: "男のメンズ美容の比較メディア。チー牛脱却のための肌質別比較＆最短ロードマップ。",
     url: "https://tigyu-mens.vercel.app",
     siteName: "もうチー牛とは呼ばせない！ ゼロから始める垢抜けコスメ塾",
     locale: "ja_JP",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "メンズコスメ初心者の垢抜けロードマップ｜ゼロから始める垢抜けコスメ塾（チー牛卒業）",
-    description: "男の劇的垢抜け検証メディア。チー牛脱却のための肌質別比較＆最短ロードマップ。",
+    description: "男のメンズ美容の比較メディア。チー牛脱却のための肌質別比較＆最短ロードマップ。",
     creator: "@tigyu-cosme.bsky.social",
   },
   robots: {
@@ -94,7 +94,7 @@ const jsonLd = {
         "@id": "https://tigyu-mens.vercel.app/#organization"
       },
       "inLanguage": "ja",
-      "description": "男の劇的垢抜け検証メディア。肌質別比較テーブルと楽天高解像度アイテムレビューを掲載。"
+      "description": "男のメンズ美容の比較メディア。肌質別比較テーブルと楽天高解像度アイテムレビューを掲載。"
     }
   ]
 };

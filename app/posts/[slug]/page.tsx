@@ -202,7 +202,7 @@ export default async function PostPage({ params }: PageProps) {
       ? post.faqs
       : [
           {
-            q: `${post.category}のアイテム選びで初心者が失敗しないコツは？`,
+            q: `${post.category}のアイテム選びで初心者が先に見るポイントは？`,
             a: `${post.targetAudience}の方は、まず自分の肌質・目的タイプ（乾燥肌・脂性肌・混合肌・高機能）に合った処方を選ぶことが最重要です。本記事の比較表から自分のタイプに該当する1本を選び、最低2週間継続して様子を見ることで確実に清潔感が底上げされます。`,
           },
           {
@@ -310,7 +310,7 @@ export default async function PostPage({ params }: PageProps) {
             {
               "@type": "HowTo",
               "name": `${post.title} の正しい実践3ステップ`,
-              "description": `${post.title}で失敗しないための朝・夜の正しい使用手順。`,
+              "description": `${post.title}の朝・夜の使用手順。`,
               "step": post.usageSteps.map((st, sIdx) => ({
                 "@type": "HowToStep",
                 "position": sIdx + 1,
@@ -390,7 +390,7 @@ export default async function PostPage({ params }: PageProps) {
             </div>
             <div className="flex items-center gap-2 text-[11px] text-zinc-400">
               <span>✔ 公式仕様・口コミ集計に基づく比較</span>
-              <span>✔ 忖度なしデメリット開示</span>
+              <span>✔ デメリットも併記</span>
             </div>
           </div>
 
@@ -399,15 +399,15 @@ export default async function PostPage({ params }: PageProps) {
             <div className="p-4 sm:p-5 my-5 rounded-xl bg-gradient-to-br from-[#1c1917] to-[#0c0a09] border border-amber-500/40 shadow-md">
               <div className="flex items-center gap-2 mb-2">
                 <span className="bg-amber-400 text-black font-black text-xs px-2 py-0.5 rounded">
-                  💡 3秒でわかる結論
+                  💡 先に読む結論
                 </span>
                 <span className="text-xs sm:text-sm font-bold text-amber-200">
-                  忙しい人のための本命ベストバイ
+                  まず候補になる1件
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed mb-3">
                 本比較でまず候補になるのは<strong>【{post.comparisonTable[0].brand}｜{post.comparisonTable[0].name}】</strong>（{post.comparisonTable[0].price}）。
-                {post.comparisonTable[0].targetSkin}に最適化され、{post.comparisonTable[0].feature}。迷ったらまずこれを選べば失敗しません。
+                {post.comparisonTable[0].targetSkin}に最適化され、{post.comparisonTable[0].feature}。迷う場合は、容量と価格例を確認して候補に入れてください。
               </p>
               <div className="flex items-center justify-between gap-2 pt-2 border-t border-zinc-800/80">
                 <span className="text-xs text-zinc-400 font-medium">
@@ -454,12 +454,12 @@ export default async function PostPage({ params }: PageProps) {
               <span className="killer-toc-label">目次：</span>
               <a href="#sec-why">1. 放置の危険性</a>
               {post.selectionCriteria && post.selectionCriteria.length > 0 && (
-                <a href="#sec-criteria">2. 失敗しない選び方</a>
+                <a href="#sec-criteria">2. 選び方のポイント</a>
               )}
               {post.comparisonTable.length > 0 && (
                 <>
                   <a href="#sec-compare">3. 厳選4選比較表</a>
-                  <a href="#sec-deepdive">4. 徹底解剖レビュー</a>
+                  <a href="#sec-deepdive">4. 詳しい見方</a>
                 </>
               )}
               {post.usageSteps && post.usageSteps.length > 0 && (
@@ -560,7 +560,7 @@ export default async function PostPage({ params }: PageProps) {
             <section id="sec-criteria" className="article-section">
               <h2 className="section-headline">
                 <span>🎯</span>
-                プロが教える！失敗しない選び方の3大鉄則
+                選び方で先に見る3つのポイント
               </h2>
               <div className="criteria-list">
                 {post.selectionCriteria.map((c, i) => (
@@ -587,7 +587,7 @@ export default async function PostPage({ params }: PageProps) {
             <h2 className="section-headline">
               <span>🔍</span>
               {post.comparisonTable.length > 1
-                ? "【タイプ別】厳選アイテムの徹底解剖＆選ぶべき理由"
+                ? "タイプ別候補の見方"
                 : "本命アイテムの比較・選び方ガイド"}
             </h2>
             <div className="deep-dive-list">
@@ -616,7 +616,7 @@ export default async function PostPage({ params }: PageProps) {
                       <p className="deep-dive-feature">{item.feature}</p>
                       {item.deepReview && (
                         <div className="deep-dive-analysis">
-                          <span className="deep-dive-analysis-label">🔬 塾長の徹底解剖レビュー</span>
+                          <span className="deep-dive-analysis-label">🔬 編集部の見方</span>
                           <p>{item.deepReview}</p>
                         </div>
                       )}
@@ -666,7 +666,7 @@ export default async function PostPage({ params }: PageProps) {
             <section className="article-section">
               <h2 className="section-headline">
                 <span>🔥</span>
-                本命ギア＆相乗アイテムの徹底解剖と選ぶべき理由
+                候補と合わせるアイテムの見方
               </h2>
               <div style={{ display: "flex", flexDirection: "column", gap: "28px", marginTop: "20px" }}>
                 {post.featureSections.map((sec, i) => (
@@ -757,7 +757,7 @@ export default async function PostPage({ params }: PageProps) {
             <section id="sec-routine" className="article-section">
               <h2 className="section-headline">
                 <span>⚡</span>
-                効果を200%引き出す！朝・夜の黄金実践3ステップ
+                朝・夜の使い方3ステップ
               </h2>
               <div className="routine-steps">
                 {post.usageSteps.map((st, i) => (
@@ -803,7 +803,7 @@ export default async function PostPage({ params }: PageProps) {
 
             {post.synergyTip && (
               <div className="synergy-box">
-                <div className="synergy-badge">🔥 相乗効果で清潔感200%UP！最強の合わせ技</div>
+                <div className="synergy-badge">🔥 合わせて確認したい記事</div>
                 <p className="synergy-text">{post.synergyTip.text}</p>
                 <Link href={`/posts/${post.synergyTip.targetSlug}`} className="synergy-link">
                   👉 あわせて読む：{post.synergyTip.targetTitle} →

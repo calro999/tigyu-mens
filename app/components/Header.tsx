@@ -11,7 +11,7 @@ export default function Header() {
       {/* ヘッダー上部（マイクロコピー・メタ情報） */}
       <div className="header-top">
         <div className="container">
-          <span className="header-top-left">男の劇的垢抜け検証メディア【公式塾】</span>
+          <span className="header-top-left">メンズ美容の比較メディア</span>
           <span className="header-top-right">最新アップデート・毎日更新中</span>
         </div>
       </div>

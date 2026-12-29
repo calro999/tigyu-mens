@@ -298,7 +298,7 @@ export default function Home() {
                   <Link prefetch={false} href="/posts/mens-eyebrow-shaping-kit">眉毛デザインと髪型セットの基礎</Link>
                 </h3>
                 <p className="step-desc">
-                  顔の印象の8割は眉毛で決まる。ボサボサ眉毛を整えて目力を200%引き上げるセルフカット術と、朝5分のワックス技術を伝授。
+                  眉毛と髪型を整える順番と、朝5分で済ませるセットの考え方を整理しています。
                 </p>
               </div>
             </div>
