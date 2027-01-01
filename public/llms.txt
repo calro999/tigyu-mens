@@ -15,11 +15,11 @@
 - [バームを塗って流しても、小鼻のザラつきが残るのはなぜ？](https://tigyu-mens.vercel.app/posts/mens-pore-cleansing-balm-deep): クレンジングバームを使っても小鼻のザラつきが残るのは、量・なじませ時間・乳化のどこかでつまずいていることが多い。乾いた手で使う理由、30〜60秒の目安、すすぎの水温、髭剃りとの順番まで、男の使い方を手順で整理した。
 - [朝塗っても昼には口まわりが粉を吹く…メンズオールインワンジェルは乾燥肌でどう選ぶ？4選比較](https://tigyu-mens.vercel.app/posts/mens-deep-moisture-all-in-one-gel): 冬の暖房と髭剃りで乾く肌の量と塗り分け、帰省や写真の日の使い方
 - [年末の大掃除で手が荒れる…ベタつかないメンズハンドクリームは水仕事の前後でどう使い分ける？](https://tigyu-mens.vercel.app/posts/mens-hand-cream-smooth-non-sticky): 大掃除の手袋・作業後・寝る前の塗り分け、香り付きと無香料の場面別使い分け
-- [クリスマス前に頬が粉を吹く…冬のメンズCICAクリームは暖房と髭剃りでどう使い分ける？](https://tigyu-mens.vercel.app/posts/mens-winter-cica-barrier-cream-dry): 暖房の風向き、髭剃り後の塗り方、前日に新しいものを試さない注意、同じVT 50ml別掲載の見分け方
+- [仕事始めに頬が粉を吹く…1月の乾燥でCICAクリームは暖房と髭剃りでどう分ける？](https://tigyu-mens.vercel.app/posts/mens-winter-cica-barrier-cream-dry): 1月の仕事始めの暖房・髭剃りと写真の日で塗る場所を分ける、CICAクリーム4件の価格例と別掲載の見分け方（最終更新2027.01.01）
 - [クリスマス当日の食事で香水が強すぎたらどうする？メンズ練り香水は量と場所で分ける](https://tigyu-mens.vercel.app/posts/mens-solid-perfume-soap-scent): クリスマス当日の食事と年末年始の帰省先での量・場所・付け直し、塗りすぎたときの戻し方、価格とレビュー件数の見方
 - [年末年始の帰省、何泊分を持っていく？メンズトラベルスキンケアは日数と髭剃りで分ける](https://tigyu-mens.vercel.app/posts/mens-travel-skincare-trial-set-pouch): 1泊・2〜3泊・4泊以上の量の目安、足りない工程の見分け方、髭剃りと写真の日の順番、出発前に試す理由
 - [年末年始に髭を剃ると頬がヒリヒリする…アフターシェーブはしみる日と乾く日でどう分ける？](https://tigyu-mens.vercel.app/posts/mens-after-shave-lotion-calm): 帰省前夜・当日朝・忘年会翌朝の場面別、エタノールと香料の表示、保湿の重ね方
-- [年末年始の写真で唇の皮むけが目立つ…メンズカラーリップは荒れた日と血色だけ足したい日でどう分ける？](https://tigyu-mens.vercel.app/posts/mens-winter-lip-balm-tint-chapped): 荒れた日と血色だけ足したい日の分け方、写真・食事の塗り直し
+- [1月の写真で唇の皮むけが目立つ…カラーリップは荒れた日と血色だけの日でどう分ける？](https://tigyu-mens.vercel.app/posts/mens-winter-lip-balm-tint-chapped): 1月の新年会・成人式・仕事始めで荒れた日と血色だけの日を分ける、カラーリップ4件の価格例と塗り直し（最終更新2027.01.01）
 - [出勤前の雪かきで腰が終わる。押すだけの家庭用除雪機は男一人で足りる？](https://tigyu-mens.vercel.app/posts/mens-morning-snow-shoveling-back-pain-electric-snow-blower): PR：朝の雪かきで腰を痛め、汗だくで出勤する男へ。家庭用電動除雪機4種を腰負担の軽さ順に、重さ・除雪幅・電源・価格目安で比べました。公式仕様ベースで、向かない雪と安全注意も明記します。
 - [車と現場で温かい飲み物が飲めない。沸かせる水筒は電源で選ぶ5種](https://tigyu-mens.vercel.app/posts/mens-car-site-morning-hot-drink-electric-bottle-kettle): 車・現場・出勤前向けに、沸かせる水筒と電気ケトル5種を電源・容量・沸騰時間・温度調節・漏れ対策・価格で比較。車載12Vと家庭用コンセント、保温だけのボトルとの区別も明記。
 - [家族写真で口まわりだけ青い…青髭コンシーラーは色と量をどう分ける？](https://tigyu-mens.vercel.app/posts/mens-beard-concealer-guide): 年末年始の家族写真や初詣で、剃ったはずの口まわりだけ青く見える。青髭は肌色を厚く塗るより、オレンジ系を青い場所だけに少量置くほうが自然に見えやすい。帰省・写真・仕事始めの場面別に、色と量、夕方の直し方を分けて整理した。
