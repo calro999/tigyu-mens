@@ -23,7 +23,7 @@
 - [出勤前の雪かきで腰が終わる。押すだけの家庭用除雪機は男一人で足りる？](https://tigyu-mens.vercel.app/posts/mens-morning-snow-shoveling-back-pain-electric-snow-blower): PR：朝の雪かきで腰を痛め、汗だくで出勤する男へ。家庭用電動除雪機4種を腰負担の軽さ順に、重さ・除雪幅・電源・価格目安で比べました。公式仕様ベースで、向かない雪と安全注意も明記します。
 - [車と現場で温かい飲み物が飲めない。沸かせる水筒は電源で選ぶ5種](https://tigyu-mens.vercel.app/posts/mens-car-site-morning-hot-drink-electric-bottle-kettle): 車・現場・出勤前向けに、沸かせる水筒と電気ケトル5種を電源・容量・沸騰時間・温度調節・漏れ対策・価格で比較。車載12Vと家庭用コンセント、保温だけのボトルとの区別も明記。
 - [家族写真で口まわりだけ青い…青髭コンシーラーは色と量をどう分ける？](https://tigyu-mens.vercel.app/posts/mens-beard-concealer-guide): 年末年始の家族写真や初詣で、剃ったはずの口まわりだけ青く見える。青髭は肌色を厚く塗るより、オレンジ系を青い場所だけに少量置くほうが自然に見えやすい。帰省・写真・仕事始めの場面別に、色と量、夕方の直し方を分けて整理した。
-- [クレンジングバームは男の毛穴に合う？小鼻の黒ずみが洗顔で落ちない人の選び方3選](https://tigyu-mens.vercel.app/posts/mens-cleansing-balm-blackhead): バームが合う日と洗顔だけで済む日、容量と価格例の読み方、ニキビがある日の注意
+- [バレンタイン前に鼻の黒ずみが気になる…メンズクレンジングバームは毎日使うべき？](https://tigyu-mens.vercel.app/posts/mens-cleansing-balm-blackhead): バレンタイン前・卒業・新生活の小鼻の黒ずみ、毎日使うか週2〜3回かの分け方と3製品のW洗顔・1回量（最終更新2027.01.01）
 - [髭剃り後に頬が赤くヒリつく…CICAクリームは剃った直後と夜でどう分ける？](https://tigyu-mens.vercel.app/posts/mens-cica-repair-cream): 髭剃り直後と夜の量・順番、同じVT 50ml別掲載の見分け方
 - [シューツリーはコスパがいい？革靴の履きジワと湿気、木製4選のサイズ選び](https://tigyu-mens.vercel.app/posts/mens-wooden-shoe-trees-cedar): サイズが合わない失敗、湿気を休ませてから入れる順番、価格例の読み方
 - [朝、頬が粉を吹くのに化粧水が面倒…大容量フェイスパックは毎日使っていい？](https://tigyu-mens.vercel.app/posts/mens-bulk-face-sheet-mask): 毎日用と週1〜2回用の分け方、貼る時間、枚数と価格例の読み方
